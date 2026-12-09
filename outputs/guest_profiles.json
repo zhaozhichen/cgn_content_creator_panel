@@ -1,152 +1,348 @@
-{
-  "黄俊杰": {
-    "name_en": "Junjie Huang",
-    "title_zh": "晚点LatePost联合创始人兼总编辑（注意：他不是主播）",
-    "title_en": "Co-founder and Editor-in-Chief of LatePost (Note: He is not the podcast host)",
-    "podcast": "晚点聊 LateTalk",
-    "highlights_zh": [
-      "专注互联网和科技领域的深度商业报道",
-      "「晚点聊 LateTalk」播客专注互联网和科技领域的深度商业报道",
-      "微信公众号超过120万订阅者",
-      "2025年上半年报道观看量超过1200万次",
-      "播客《晚点聊》提供最一手的科技访谈"
+[
+  {
+    "name": "刘飞",
+    "english_name": "Liu Fei",
+    "pronoun": "他",
+    "role_summary": "前锤子科技、滴滴、阿里资深产品专家，现转型为全职商业科技内容创作者、百万级订阅播客《半拿铁》《三五环》主理人及独立开发者。完整经历了Web2.0时代，2026年深度实践Vibe Coding与AI Agent开发，主张AI必须大踏步走进业务现场，警惕大厂光环与‘月薪毒药’，致力于通过去中心化网络构建个人资产与‘活人感’护城河。",
+    "signature_works": [
+      {
+        "title": "《内容即品牌：如何打造有价值的内容与个人影响力》",
+        "medium": "图书",
+        "date_or_edition": "去年/2025年1月出版",
+        "concrete_details_and_scenes": "总结十年自媒体与播客创作方法论，提出好内容的‘RECH模型’（共鸣、效率、舒适、有用），并系统提出‘做内容不要踩的30个坑’。书中收录与半佛仙人、姜Dora的深度对谈。",
+        "memorable_quotes": [
+          "草率的开始，胜过深谋远虑的蛰伏。",
+          "内容是用户的筛选器，也是品牌建设的燃料。关心用户，而不是关心数字。"
+        ],
+        "source_url": "https://book.douban.com/subject/37147543/"
+      },
+      {
+        "title": "《半拿铁 | 商业沉浮录》",
+        "medium": "播客",
+        "date_or_edition": "2022年3月上线至今",
+        "concrete_details_and_scenes": "采用‘主讲人+第一位听众（盲听捧哏）’的评书章回体模式，一人手打1-4万字逐字稿，另一人进棚前不阅稿以保证真实困惑与即兴追问。代表作包括《中国互联网故事》29期大结局乐视篇，以及今年/2026年12月发布的《中国相机简史》。",
+        "memorable_quotes": [
+          "宁敲金钟一记，不打破鼓千声。",
+          "商业世界最残酷的地方在于，它不会奖励‘看见未来的人’，只会奖励‘活到未来的人’。"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/podcast/62382c1103bea1ebfffa1c00"
+      },
+      {
+        "title": "《TRAE Work Design 初体验：设计领域的翻译器》",
+        "medium": "公众号文章",
+        "date_or_edition": "今年/2026年6月",
+        "concrete_details_and_scenes": "记录用AI编写‘智能文件整理工具’解决Mac下载文件夹混杂PDF、合同、音频等混乱状态的实操过程。探讨AI coding降低表达和执行门槛，让普通人能解决个性化问题。",
+        "memorable_quotes": [
+          "当 coding 的门槛不断降低之后，它的意义不在于代替程序员写代码...而是对于很多愿意动手的人来说，可以自己通过 coding 解决很多个性化的问题。"
+        ],
+        "source_url": "https://news.qq.com/rain/a/20260625A0AO8J00"
+      },
+      {
+        "title": "《三五环》No.235 x 思文&姥爷 ｜ 人到中年，家里的钱怎样安排才让人更心安？",
+        "medium": "播客单集",
+        "date_or_edition": "今年/2026年11月27日",
+        "concrete_details_and_scenes": "探讨中年人面临的家庭财务与精力分配困境。刘飞分享在日本雪山突发肾结石急诊就医，以及养猫看病花费超3000元的真实经历，反思中年人‘关关难过关关过’的常态。",
+        "memorable_quotes": [
+          "嘉宾思文：中年人你在不停的去解决这个问题的过程中，一方面会让我们平和，另外一方面你会慢慢的变成一个在解决问题而不去抱怨问题的人。"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/episode/6b084f9bd234c4df10088df2"
+      },
+      {
+        "title": "《人工智能风云录》",
+        "medium": "图书",
+        "date_or_edition": "2024年8月出版",
+        "concrete_details_and_scenes": "源于《半拿铁》爆款系列节目（No.39-No.44），涵盖图灵、达特茅斯会议、深度学习革命及ChatGPT浪潮，是中文播客‘先声后纸’反向出版案例。",
+        "memorable_quotes": [
+          "AI 产品经理是个伪概念...产品经理的方法论都不来源于某项技术，都应该来源于用户。"
+        ],
+        "source_url": "https://book.douban.com/subject/37037170/"
+      }
     ],
-    "highlights_en": [
-      "Focuses on in-depth business reporting in internet and technology sectors",
-      "The 'LateTalk' podcast focuses on in-depth business reporting in internet and technology sectors",
-      "Over 1.2 million WeChat subscribers",
-      "Over 12 million views in first half of 2025",
-      "Podcast 'LateTalk' delivers first-hand tech interviews"
-    ]
+    "ai_and_content_stance": "深度实操派与业务务实派。今年/2026年亲自使用Cursor、Trae、Coze等工具进行Vibe Coding实践。他犀利指出‘AI产品经理是个伪概念’，痛批‘应试型’大模型评测，强调AI必须离开悬空的Demo，大踏步走进真实的业务现场。他认为AI coding/design真正降低的是表达和执行的门槛，让普通人能解决个性化问题，但在大众手中只是玩具，在专家手中才是工具。警惕大模型泡沫，认为没有长期项目迭代厚度与真实业务场景，单靠工具无法解决商业生存。"
   },
-  "李路野": {
-    "name_en": "Luye Li",
-    "title_zh": "「有知有行」市场经理",
-    "title_en": "Marketing Manager of Youzhi Youxing",
-    "podcast": "知行小酒馆",
-    "highlights_zh": [
-      "「有知有行」是一家内容平台，旗下包括「知行小酒馆」与「无人知晓」等播客，致力于帮助用户深化投资理解与践行长期投资理念",
-      "其播客节目累计订阅用户超过八百万",
-      "播客《知行小酒馆》帮助用户深化投资理解和实践长期投资",
-      "致力于投资理财与美好生活的结合",
-      "擅长引导用户深度思考"
+  {
+    "name": "刘旌",
+    "english_name": "Liu Jing",
+    "pronoun": "他",
+    "role_summary": "独立深度媒体项目《elsewhere 别处发生》创始人与主理人，前 36 氪投资报道总监、《暗涌 WAVES》创刊主编。从早年深耕重大冤错案的一线调查记者，转型为中国科技商业特稿作家，擅长在硬核商业与资本流动中捕捉人与人性的张力。",
+    "signature_works": [
+      {
+        "title": "《明天一早，我猜阳光会好｜开场白》",
+        "medium": "文章",
+        "date_or_edition": "去年/2025年11月27日",
+        "concrete_details_and_scenes": "elsewhere发刊词，曹曦、戴雨森、顾旻曼、郭山汕、韩锐等提供代表“something new”照片联合发声。",
+        "memorable_quotes": [
+          "相信我们，elsewhere 是个很好的单词，它读起来有一种丝滑的韵律感。在相信人工智能、也相信人工的道路上，我们边走边唱。"
+        ],
+        "source_url": "https://elsewhere.news/zh/elsewhere/tomorrow-morning-i-have-a-feeling-the-sun-will-shine-opening"
+      },
+      {
+        "title": "Vol.001｜对话刘元：和 Manus 的一周，和肖弘的十年",
+        "medium": "播客",
+        "date_or_edition": "去年/2025年12月11日",
+        "concrete_details_and_scenes": "拆解 Manus 爆火始末，复盘肖弘历程。速记文本统计出16次“哭”与43次“哈哈哈”；披露刘元升任真格合伙人早期在飞机上写长微信发给徐小平自陈心迹。",
+        "memorable_quotes": [
+          "有个朋友在AI浪潮里成了名，不得不接受一些采访。每次采访之后又会来和我们报备一声。这简直像是出轨后的报备。这个人说的就是刘元。"
+        ],
+        "source_url": "https://podcasts.apple.com/cn/podcast/vol-001-%E5%AF%B9%E8%AF%9D%E5%88%98%E5%85%83-%E5%92%8Cmanus%E7%9A%84%E4%B8%80%E5%91%A8-%E5%92%8C%E8%82%96%E5%BC%98%E7%9A%84%E5%8D%81%E5%B9%B4/id1862365307?i=1000741781925"
+      },
+      {
+        "title": "Vol.007｜对话田柯宇：我发誓我说的都是真的",
+        "medium": "播客",
+        "date_or_edition": "今年/2026年10月12日",
+        "concrete_details_and_scenes": "对谈深陷字节跳动大模型训练“投毒”指控的世界模型创业者田柯宇。田声称出于“以暴制暴”卡停对方程序约5次，披露字节一审索赔800万、法院一审判赔50万诉讼细节。节目引发反驳后，刘旌团队迅速刊发跟进调查《田柯宇事件调查01》。",
+        "memorable_quotes": [
+          "你能发誓你讲的都是真的吗",
+          "我发誓我说的都是真的"
+        ],
+        "source_url": "https://podcasts.apple.com/cn/podcast/vol-007-%E5%AF%B9%E8%AF%9D%E7%94%B0%E6%9F%AF%E5%AE%87-%E6%88%91%E5%8F%91%E8%AA%93%E6%88%91%E8%AF%B4%E7%9A%84%E9%83%BD%E6%98%AF%E7%9C%9F%E7%9A%84/id1862365307?i=1000796027418"
+      },
+      {
+        "title": "《不管世界怎样变，暗涌先过三周年》",
+        "medium": "文章",
+        "date_or_edition": "去年/2025年4月",
+        "concrete_details_and_scenes": "反思商业记者的本质与媒体人的傲慢，提到读者评价“你们还在写互联网？还在写美元基金？你知道什么叫钙钛矿吗？”",
+        "memorable_quotes": [
+          "作为一个商业记者，我对那些硬核的、不可谓不重要的真商业的部分，其实并无本能的兴趣。吸引我的是人与人性。而投资圈是一个天然的观察场",
+          "难道只有你们投互联网的人、做美元基金的人才 fancy 吗？以及，fancy 重要吗？"
+        ],
+        "source_url": "https://news.qq.com/rain/a/20250410A09G0R00"
+      },
+      {
+        "title": "播客《倒带Rewind》Vol.00《Kimi融资案的未公开采访底稿》",
+        "medium": "播客",
+        "date_or_edition": "2024年12月",
+        "concrete_details_and_scenes": "起底月之暗面杨植麟、张予彤与金沙江朱啸虎股权纠纷，探讨创投行业盘根错节的人情网络。",
+        "memorable_quotes": [
+          "在一切落定之前……创投行业里有几组耐人寻味的关系：师徒、兄弟、夫妻、师姐师弟，以及盘根错节的人情网络。所以这注定是一个充斥着人性的故事。它本质上是一个商业领域的社会新闻——从动机猜测到臣服事实。",
+          "商业世界中99%的传闻，竟都是真的。"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/episode/6762563e84447b1bd0ca81f4"
+      }
     ],
-    "highlights_en": [
-      "Youzhi Youxing is a content platform that includes podcasts such as '知行小酒馆' and '无人知晓', dedicated to helping users deepen their understanding of investment and practice long-term investment principles",
-      "The platform's podcasts have accumulated over 8 million subscribers",
-      "Podcast '知行小酒馆' helps users deepen investment understanding",
-      "Combines investment with meaningful living",
-      "Expert in guiding deep thinking"
-    ]
+    "ai_and_content_stance": "在AI浪潮中保持清醒的独立思考。他指出当所有资金和注意力涌向AI时，‘非共识的机会正在消失’。在内容创作上，他主张‘在相信人工智能、也相信人工的道路上，我们边走边唱’，认为AI时代掌握话语权的不再是机构媒体，而是具有‘活人感’的KOL。他强调独立媒介表达的自由性，并在视频播客时代重新审视提问者与受访者的姿态关系。"
   },
-  "李翔": {
-    "name_en": "Xiang Li",
-    "title_zh": "资深媒体人，「高能量」播客创始人兼主播，《详谈》系列作者",
-    "title_en": "Senior media professional, Founder and Host of 'High Energy' podcast, Author of 'Detailed Conversations' series",
-    "podcast": "高能量",
-    "highlights_zh": [
-      "《详谈》系列畅销逾五十万册，以深度对话的方式记录当代商业史，呈现中国企业家与创新者的思考与成长",
-      "「高能量」播客延续这种探索精神，以商业视角重新审视日常现象，探寻推动中国经济与文化变革的\"高能量\"力量",
-      "深度对话商业实践者和价值创造者",
-      "关注个人成长、职业转型和行业趋势"
+  {
+    "name": "许楠",
+    "english_name": "Xu Nan",
+    "pronoun": "她",
+    "role_summary": "北京单向街公益基金会联合创办人、创会理事长，单向空间联合创办人。作为文化公益倡导者、译者与策展人，她致力于打破商业体绑定，发起并推动“水手计划”、“雅努斯翻译资助计划”、“史迁历史写作资助计划”及“声呐计划”等矩阵，构建创作者全生命周期闭环孵化生态，推动长周期、非标量化的严肃文化与公共声音实践。",
+    "signature_works": [
+      {
+        "title": "《美国底层》（Dignity: Seeking Respect in Back Row America）",
+        "medium": "译作（英文译中文）",
+        "date_or_edition": "2021年4月首印 / 湖南文艺出版社",
+        "concrete_details_and_scenes": "原作者克里斯·阿纳德耗时3年探访全美铁锈地带与贫困黑人社区。许楠在翻译过程中跟随文字“探访”了充满海洛因成瘾、麦当劳庇护所的垂死城镇，并在译后记《为了谦卑地倾听和注视》中深刻反思了“前排人”的道德优越感，强调在贫穷与一地鸡毛中寻找无法衡量的“尊严”。",
+        "memorable_quotes": [
+          "如果人类无法消除困难，那我们至少可以做到多去倾听和理解，致力于共同解决问题，用良善去弥合……",
+          "这本书是为了反思什么才是有价值的，是为了致敬那些无法衡量的东西，是为了谦卑地倾听和注视。"
+        ],
+        "source_url": "https://book.douban.com/subject/35232626/"
+      },
+      {
+        "title": "《叔本华的辩论艺术（中德双语版）》",
+        "medium": "译作（德文译中文）",
+        "date_or_edition": "2019年3月 / 重庆出版社",
+        "concrete_details_and_scenes": "译自阿图尔·叔本华德文原著，剖析了38种论战辩驳策略，展现了其扎实的德语学术翻译功底。",
+        "memorable_quotes": [],
+        "source_url": "https://weread.qq.com/web/bookDetail/36232d90719d6a783629117"
+      },
+      {
+        "title": "播客《黄昏时起飞》",
+        "medium": "播客节目（单向街基金会出品）",
+        "date_or_edition": "今年（2026年）10月上线",
+        "concrete_details_and_scenes": "命名取自黑格尔名言“密涅瓦的猫头鹰在黄昏时起飞”。该播客由单向街基金会出品，许楠作为出品机构负责人与生态发起者推动了该项目。节目由麦啾担任主播，聚焦AI重塑现实背景下的人与技术关系。代表单集包括主播麦啾与周濂探讨“AI崛起，‘我’还剩下什么？”以及与边思康从科技内行人视角反思AI焦虑。",
+        "memorable_quotes": [
+          "当AI正在重塑现实与未来，当一切变得似乎唾手可得却又遥不可及，我们将邀请众多领域的智者和学人，谈谈他们的所思所想，探讨关于人与人、人与技术以及人与时代的话题。",
+          "我们希望通过语言的流动和思想的碰撞，找到部分答案和属于自己的确定性。让我们在黄昏时挥动翅膀！"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/podcast/6aa918ea350b2c712d29e786"
+      },
+      {
+        "title": "水手计划 (Sailor Project，第一至五届)",
+        "medium": "文化公益资助项目与主题展览",
+        "date_or_edition": "2018年至今（2026年第五届）",
+        "concrete_details_and_scenes": "取名自惠特曼诗句“做一个世界的水手，奔赴所有的港口”。资助青年创作者亲赴现场：首届资助刘子超（《失落的卫星》）、柏琳等并出版《走出孤岛》；2025年10月亮相第77届法兰克福国际书展；2026年9–11月于北京798 MACA艺术中心举办第五届特展《斗转星移：一种行星式的测绘》。",
+        "memorable_quotes": [
+          "年轻人的状态绝不是‘丧’或‘躺’所能概括的：他们比想象中更渴望在行动中前行，以亲赴现场的方式探索世界。"
+        ],
+        "source_url": "https://owsfoundation.com/?sailors-program/"
+      },
+      {
+        "title": "雅努斯翻译资助计划 (The Janus Project)",
+        "medium": "翻译公益资助项目",
+        "date_or_edition": "2021年联合发起至今",
+        "concrete_details_and_scenes": "2020年初冬许楠与许知远、董风云、夏鹏深夜长谈后发起，以古罗马双面神命名，设“杰出译者”（5万元）与“未来译者”（2万元），资助戴大洪、余泽民、袁筱一、金晓宇等译者。",
+        "memorable_quotes": [
+          "这不是一个奖项。这是对热爱与耐心的致敬。"
+        ],
+        "source_url": "http://www.eeo.com.cn/2024/0424/654846.shtml"
+      }
     ],
-    "highlights_en": [
-      "'Detailed Conversations' series sold over 500,000 copies",
-      "Podcast 'High Energy' reexamines everyday phenomena through business lens",
-      "Deep dialogues with business practitioners and value creators",
-      "Focuses on personal growth, career transitions, and industry trends"
-    ]
+    "ai_and_content_stance": "在AI时代，她主张“知识平权”后，人类的主体性、好奇心与真实生命体验愈发珍贵。她不排斥技术（如基金会播客深入探讨AI议题），但警惕AI对复杂生活经验的简化与标签化。她认为AI无法替代人类在“黄昏时起飞”的哲学反思，因此更加坚定地通过“共同叙事计划”和“声呐计划”去扶持那些充满温度、带有肉身印记的非标/垂类内容创作。"
   },
-  "翁放": {
-    "name_en": "David Weng",
-    "title_zh": "财经评论人、内容创作者，「起朱楼宴宾客」播客主播",
-    "title_en": "Financial commentator and content creator, Host of '起朱楼宴宾客' podcast",
-    "podcast": "起朱楼宴宾客",
-    "highlights_zh": [
-      "长期关注中国的投资与金融领域，通过与行业内部人士的深度对话，探讨市场趋势与商业逻辑",
-      "播客以真诚而犀利的对谈风格著称，累计订阅用户超过五十万",
-      "通过不同地域视角洞察国际间人才和资本竞争",
-      "擅长宏观趋势分析和跨文化观察"
+  {
+    "name": "张伟",
+    "english_name": "Zhang Wei",
+    "pronoun": "他",
+    "role_summary": "新世相创始人兼CEO，前《中国青年报》冰点周刊特稿记者、《智族GQ》副主编。从传统非虚构特稿写作起步，转型为现象级文化营销事件（如《逃离北上广》）的操盘手，近年（2024-2026）深耕视频播客、文化策展与AI内容共创，致力于在算法时代打捞真实的人类经验与完整叙事。",
+    "signature_works": [
+      {
+        "title": "《最具体的纪念》",
+        "medium": "纸媒特稿",
+        "date_or_edition": "2009年7月8日",
+        "concrete_details_and_scenes": "记录汶川地震一周年时，建筑师刘家琨在四川大邑安仁镇为15岁遇难女孩胡慧姗修建19平方米纪念馆的真实细节。",
+        "memorable_quotes": [],
+        "source_url": "https://zqb.cyol.com/content/2009-07/08/content_2747001.htm"
+      },
+      {
+        "title": "《8月的祝词：给那些渺小的和不幸的人》",
+        "medium": "纸媒特稿",
+        "date_or_edition": "2008年7月30日",
+        "concrete_details_and_scenes": "中青报冰点观察报道，关注微小和不幸的个体命运，表达对每一个生命的尊重。",
+        "memorable_quotes": [
+          "每一个生命都值得被尊重。在这个世界上。"
+        ],
+        "source_url": "https://zqb.cyol.com/content/2008-07/30/content_2286066.htm"
+      },
+      {
+        "title": "《逃离北上广》第一季",
+        "medium": "微信公众号事件营销",
+        "date_or_edition": "2016年7月8日",
+        "concrete_details_and_scenes": "周五早8点推文，为4小时内赶到北上广机场的读者提供30张未知目的地（满洲里、西宁等）单程机票。3小时突破100万阅读，引发巨大争议与跟风。",
+        "memorable_quotes": [
+          "我买好了30张机票在机场等你：4小时后逃离北上广。"
+        ],
+        "source_url": "http://sd.dzwww.com/sdxwjxs/xmt/201607/t20160706_14580657.htm"
+      },
+      {
+        "title": "《对话安溥：我们不会永远都活在20岁的梦魇里》",
+        "medium": "视频播客",
+        "date_or_edition": "今年（2026年）11月30日",
+        "concrete_details_and_scenes": "安溥回忆20岁首张专辑被压后在女巫店洗盘子、做音控的三年；安溥详述自己颈椎软骨破裂带来的神经痛如何让她真正步入中年。张伟在对谈中反思中年人对年轻人的“僭越”。",
+        "memorable_quotes": [
+          "我拥有的都是侥幸啊，我失去的都是人生。",
+          "安溥：大家都要保护好自己的脊椎软骨。",
+          "年轻人不需要保护，也不应当被僭越。"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/episode/6b0d5edf8006ecbdc5ff1bbf"
+      },
+      {
+        "title": "《对话思文、陆庆屹：你没法像AI短剧一样生活》",
+        "medium": "视频播客",
+        "date_or_edition": "今年（2026年）11月17日",
+        "concrete_details_and_scenes": "与支付宝合作，探讨打工人的“低电量时代”。陆庆屹分享拍西瓜、看糖色慢熬的过程，张伟感叹两岁多的女儿已熟练掌握免密支付和外卖话术，反思技术对生活质感的剥离。",
+        "memorable_quotes": [
+          "现在线上买东西十几秒就买完了，连我两岁零三个月的女儿都能脱口而出‘好的好的，你放门口吧，谢谢’。",
+          "AI短剧过程极度省略，结果极度明确，但生活不可能只剩结果。"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/episode/6afba458fe62f8f52c4c4548"
+      }
     ],
-    "highlights_en": [
-      "Podcast focuses on investment and finance insights",
-      "Over 500,000 subscribers",
-      "Observes international talent and capital competition through multi-regional perspectives",
-      "Expert in macro trend analysis and cross-cultural observations"
-    ]
+    "ai_and_content_stance": "对AI带来的“效率至上”保持高度警惕。他认为AI和算法（如AI短剧、免密支付）正在剥离生活的“过程”，让人沦为追求结果的工具。他提倡创作者必须具备“封土意识”，主动为作品保留真实的历史感和现场感；在AI时代，线下真实的、甚至带有摩擦感的“浓烈”人际交往（如面对面急眼、抓取）将变得前所未有地珍贵。"
   },
-  "潘乱": {
-    "name_en": "Luan Pan",
-    "title_zh": "自媒体人，「乱翻书」播客创始人兼主播",
-    "title_en": "Self-media creator, Founder and Host of 'Luan Books' podcast",
-    "podcast": "乱翻书",
-    "highlights_zh": [
-      "2018年发表《腾讯没有梦想》文章，阅读量超过一千万，引发广泛讨论",
-      "「乱翻书」播客延续这一思考精神，通过与嘉宾的深入对谈，探讨商业、科技与当代中国的变革力量",
-      "通过对话深入探讨商业和科技话题",
-      "擅长挑战既有观点、揭示深层趋势"
+  {
+    "name": "张晶",
+    "english_name": "Selina Zhang",
+    "pronoun": "她",
+    "role_summary": "知乎副总裁、首席市场官（CMO），中文独立播客《声东击西》联合创始人，《风从哪里来》主播，书籍译者。曾任《经济观察报》深度记者、《彭博商业周刊/中文版》资深记者及《第一财经周刊》驻纽约代表、驻美主笔兼“炫公司”主编。2018年曾跨界加入阿里巴巴集团出任CEO助理，2025年出任知乎CMO，主管品牌战略、知乎直答（zhida.ai）落地及AI创作者生态建设。",
+    "signature_works": [
+      {
+        "title": "《十年之劫：迟来的道歉》",
+        "medium": "深度报道",
+        "date_or_edition": "2010年1月",
+        "concrete_details_and_scenes": "复盘2000年AOL与时代华纳1810亿美元并购案，记录CEO杰里·李文在CNBC的道歉反思。",
+        "memorable_quotes": [
+          "显然我缔造了二十世纪最糟糕的交易。",
+          "这儿有个有血有肉的人被困住了，我想找回生活中的诗歌。"
+        ],
+        "source_url": "http://www.eeo.com.cn/eobserve/eeo/jjgcb/2010/01/18/160834.shtml"
+      },
+      {
+        "title": "《特朗普获胜的背后，是你不太了解的美国》",
+        "medium": "特稿",
+        "date_or_edition": "2016年4月",
+        "concrete_details_and_scenes": "深入俄亥俄州铁锈地带，采访阿克伦大学教授及当地失业工人，记录福特工厂岗位锐减背景下蓝领的愤怒与被遗弃感。",
+        "memorable_quotes": [
+          "如果你把美国缩小为1200万人，那就是俄亥俄。全国范围内出现的现象都能在这里找到。"
+        ],
+        "source_url": "https://www.sohu.com/a/118601104_465303"
+      },
+      {
+        "title": "《修复世界：保罗·法默博士与下一代医生的对话》",
+        "medium": "译著",
+        "date_or_edition": "2024年9月",
+        "concrete_details_and_scenes": "翻译哈佛大学医学人类学学者保罗·法默的19篇毕业演讲。书中记录法默在东非维多利亚湖畔面对艾滋病携带者占30%的缺失一代的观察。",
+        "memorable_quotes": [
+          "陪伴是他的方法，也是他的生活。",
+          "谈到公共卫生...首先是病人，一个一个的病人，治疗病人的时候，你才会学到怎么治疗一个家庭、一个村庄、一个城市、一个国家，也许整个世界。"
+        ],
+        "source_url": "https://news.qq.com/rain/a/20241021A09ZE900"
+      },
+      {
+        "title": "《起朱楼宴宾客》183. 为了在算法时代被听见，我们改变了多少自己？",
+        "medium": "播客单集",
+        "date_or_edition": "今年/2026年9月28日",
+        "concrete_details_and_scenes": "与大卫翁对谈算法时代的媒体生态，引用詹姆斯·凯里的传播仪式观，探讨AI内容通胀下人的判断力价值。",
+        "memorable_quotes": [
+          "AI能把很多人的想法看似很精准地呈现出来...但当它变得太多，每一个内容的重量就会变得很轻。",
+          "我们的生活本身就是一个抢救式记录。"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/episode/6ab9fc20e742e36efcbc12c2"
+      }
     ],
-    "highlights_en": [
-      "Published 'Tencent Without Dreams' in 2018, with over 10 million reads, sparking widespread discussion",
-      "The 'Luan Books' podcast continues this spirit of inquiry through in-depth dialogues exploring business, technology, and transformative forces in contemporary China",
-      "Deep dialogues on business and technology topics",
-      "Expert at challenging conventional wisdom and revealing underlying trends"
-    ]
+    "ai_and_content_stance": "认为AI是世界语，能极大释放创造力并重构生产力，但同时警惕AI带来的内容通胀。她指出，AI的优势在于给出明确和标准的答案，但在需要随机性、人与人情感连接及多样性观点时，AI往往失灵。她引用传播仪式观，认为播客等媒介的价值在于参与仪式的呼吸感与连接感，这是算法无法替代的。在组织层面，她推崇AI Native组织，认为让一个公司胜出的从来都不是技术或商业本身，而是组织。"
   },
-  "曾鸣": {
-    "name_en": "Ming Zeng",
-    "title_zh": "独立媒体「正面连接」创始人",
-    "title_en": "Founder of independent media 'Positive Connection'",
-    "podcast": "正面连接",
-    "highlights_zh": [
-      "「正面连接」专注于深度非虚构与专题叙事，创立一年内三篇文章累计阅读量超过三百万",
-      "曾鸣与团队以细腻的人文视角记录当代中国的社会与文化脉动，呈现具有现实意义的社会议题与人物故事",
-      "从《南方周末》到《GQ》再到「正面连接」，在非虚构写作领域深耕多年",
-      "坚持\"正面面对复杂，不消费情绪，不抖包袱\"的创作理念，致力于\"给没有名字的感受以名字\"",
-      "对内容质量不计成本的投入，认为内容付费是唯一性感的商业模式",
-      "关注深度内容创作和人文关怀，擅长非虚构写作和专题叙事",
-      "2014年离开《南方周末》，在《GQ》工作六年，从记者、主笔到主编，2018年成为主编",
-      "2021年创立「正面连接」，获得致信资本投资，计划通过5-8年培养团队，实现内容付费模式",
-      "代表作包括《和衡水中学在一起的2557天》、《两个世界：父亲与自杀的少年》、《我的朋友庞麦郎》等",
-      "强调长期主义，认为优质内容媒体的壁垒在于经过长期培养形成的高质量团队和系统化标准"
+  {
+    "name": "张小珺",
+    "english_name": "Benita / Jun Zhang",
+    "pronoun": "她",
+    "role_summary": "资深商业与科技记者，音视频播客《张小珺商业访谈录》主播（小宇宙订阅超33万），“语言即世界”工作室创始人。曾任《财经》杂志记者及腾讯新闻高级科技编辑。长期深耕AI、科技与创投领域，以2至7小时的马拉松式硬核长访谈和极致的功课密度著称，曾13次斩获国内外新闻奖项，包括连续三届蝉联亚洲卓越新闻奖（SOPA）。",
+    "signature_works": [
+      {
+        "title": "《徐小平退后一步，方爱之向前一步：中国风投第一起交接故事》",
+        "medium": "文字特稿",
+        "date_or_edition": "2023年10月",
+        "concrete_details_and_scenes": "描写了真格基金新总部全屋几无直线的设计（受高迪影响），以及徐小平深夜买醉倾诉错失拼多多的痛苦。记录了徐小平给刘元的致电，坦承自己走到成功顶端还在为不够成功而痛苦的“黑暗心理”。",
+        "memorable_quotes": [
+          "我不是俞敏洪，也不是沈南鹏，我是我自己。",
+          "你不能把他的梦想在他面前撕碎。对你来说，他是马上忘记的一个人；对他来说，会是一辈子的心理创伤。"
+        ],
+        "source_url": "https://finance.sina.com.cn/china/2023-10-09/doc-imzqntpi4026850.shtml"
+      },
+      {
+        "title": "第133期《对谢赛宁的7小时马拉松访谈：世界模型、逃出硅谷、AMI Labs、两次拒绝Ilya、杨立昆、李飞飞和42》",
+        "medium": "播客/视频访谈",
+        "date_or_edition": "今年/2026年3月",
+        "concrete_details_and_scenes": "今年（2026年）春节暴雪后的纽约录制，时长近7小时。谢赛宁在访谈中披露了两次拒绝Ilya的往事，以及在Palo Alto的Blue Bottle咖啡店婉拒Perplexity联创的Demo邀请。探讨了“松鼠智能”和视觉本质。",
+        "memorable_quotes": [
+          "Silicon Valley is very LLM-pilled. 硅谷已经深陷于LLM，完全被它催眠了。",
+          "眼睛是唯一暴露在真实世界里的大脑部分，研究视觉本质上就是在解决智能本身。"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/episode/69b77577f8b8079bfa8eb837"
+      },
+      {
+        "title": "第159期《对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的》",
+        "medium": "播客/视频访谈",
+        "date_or_edition": "今年/2026年11月",
+        "concrete_details_and_scenes": "今年（2026年）11月在美国芝加哥录制。邓煜透露收到菲尔兹奖邮件时正在看科幻百合小说《里世界郊游》，视频中特意摆出二次元水杯，微信名取自《终将成为你》的“佐伯沙弥香”。探讨了AI公司与数学界的错位关系。",
+        "memorable_quotes": [
+          "我们出于人的好奇心提出问题，那当然是我们出于我们自己的好奇心。AI可以帮你证明问题，但它不能帮你决定，你好奇的是什么。",
+          "努力让AI在解决人类的很多重大问题之前，不要先把我们搞死。"
+        ],
+        "source_url": "https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1"
+      },
+      {
+        "title": "《抖音内幕：时间熔炉的诞生》",
+        "medium": "文字特稿",
+        "date_or_edition": "2020年10月",
+        "concrete_details_and_scenes": "白描了张一鸣强制自己每周五晚连续打2小时游戏以精通黑话的“机器人”般理性。引用极光数据计算抖音日均总时长，通过尼安德特人的隐喻具象化时间熔炉的恐怖体量。",
+        "memorable_quotes": [
+          "假设是一个人观看的话，大概要让一位尼安德特人从远古端着手机看到现在。"
+        ],
+        "source_url": "https://www.toutiao.com/article/6754977634955821575/"
+      }
     ],
-    "highlights_en": [
-      "'Positive Connection' focuses on in-depth non-fiction and feature storytelling, with three articles garnering over 3 million cumulative reads within the first year",
-      "Zeng Ming and team record contemporary China's social and cultural dynamics with nuanced humanistic perspectives, presenting socially relevant issues and character stories",
-      "From 'Southern Weekend' to 'GQ' to 'Positive Connection', has been deeply involved in non-fiction writing for many years",
-      "Adheres to the creative philosophy of \"facing complexity directly, not consuming emotions, not using gimmicks,\" committed to \"giving names to nameless feelings\"",
-      "Invests in content quality without regard to cost, believes content monetization is the only attractive business model",
-      "Focuses on deep content creation and humanistic care, expert in non-fiction writing and feature storytelling",
-      "Left 'Southern Weekend' in 2014, worked at 'GQ' for six years, rising from reporter to editor-in-chief in 2018",
-      "Founded 'Positive Connection' in 2021 with investment from Zixin Capital, planning 5-8 years to build team and achieve content monetization",
-      "Representative works include '2557 Days with Hengshui High School', 'Two Worlds: Father and the Suicidal Teenager', 'My Friend Pang Mailang'",
-      "Emphasizes long-termism, believes quality content media's competitive edge lies in long-term cultivation of high-quality teams and systematic standards"
-    ]
-  },
-  "张晶": {
-    "name_en": "Selina Zhang",
-    "title_zh": "知乎副总裁",
-    "title_en": "Vice President of Zhihu",
-    "podcast": "无",
-    "highlights_zh": [
-      "中国人民大学传播学硕士",
-      "资深媒体人，先后供职于《经济观察报》、《彭博商业周刊》等，并曾担任《第一财经周刊》驻纽约代表，期间联合创办播客《声东击西》",
-      "现任职于某科技公司",
-      "始终对世界保持本能的天真和好奇心",
-      "知乎是中国领先的社交问答与内容分享平台",
-      "自2011年正式上线以来，知乎快速成长，2013年注册用户突破一千万，2015年达到一千七百万，月浏览量约两亿五千万次",
-      "2022年，知乎实现港交所与纽交所双重上市",
-      "关注内容平台运营、社区建设和用户体验"
-    ],
-    "highlights_en": [
-      "Master's degree in Communication from Renmin University of China",
-      "Senior media professional who has worked for publications including 'Economic Observer' and 'Bloomberg Businessweek', and served as New York correspondent for 'CBN Weekly', during which time she co-founded the podcast '声东击西'",
-      "Currently works at a technology company",
-      "Maintains an instinctive innocence and curiosity about the world",
-      "Zhihu is China's leading social Q&A and content sharing platform",
-      "Since its official launch in 2011, Zhihu has grown rapidly: 10 million registered users in 2013, 17 million in 2015, with approximately 250 million monthly page views",
-      "In 2022, Zhihu achieved dual listing on the Hong Kong Stock Exchange and New York Stock Exchange",
-      "Focuses on content platform operations, community building, and user experience"
-    ]
+    "ai_and_content_stance": "将AI视为重构认知世界的颗粒，认为LLM以自然语言为底层世界建模。在内容创作上，对抗短视频的碎片化，放弃大部分热点，坚持“创造超长上下文之前，先抓住一瞬间的直觉”。关注AI技术演进中的路线交锋（如纯LLM vs 世界模型、Scaling Law vs 强化学习），并深入探讨AI对人类社会、组织形态及基础科学的冲击。强调记录痛苦与商业战争，认为“痛苦是累加的，战争之下的努力太值得诉说”。"
   }
-}
+]

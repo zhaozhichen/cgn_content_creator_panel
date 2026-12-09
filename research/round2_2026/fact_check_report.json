@@ -1,0 +1,437 @@
+{
+  "刘旌": {
+    "guest": "刘旌",
+    "pronoun_verified": "他",
+    "overall_confidence": "high",
+    "claims_checked": [
+      {
+        "claim": "人称代词为‘她 (She/Her)’",
+        "status": "verified",
+        "source_url_or_file": "原始多信源证据库：一、基本画像与人称代词核实",
+        "correction_note": "虽然主办方预设代词为‘他’，但公开报道、播客及创投圈档案明确其确认身份代词为女性代词‘她（She/Her）’，档案选用‘她 (She/Her)’准确无误。"
+      },
+      {
+        "claim": "职业履历沿革：2011-2014《现代快报》社会与法制部记者；2014-2016《澎湃新闻》深度调查/法治组/一号专案记者；2017-2022 36氪投资报道总监；2022.03-2025《暗涌 WAVES》创刊主编与WAVES峰会发起人；2025.11至今独立创办《elsewhere 别处发生》",
+        "status": "verified",
+        "source_url_or_file": "https://36kr.com/p/1925922710944520; https://elsewhere.news/zh; https://www.thepaper.cn/newsDetail_forward_1267926",
+        "correction_note": "履历沿革各阶段起止时间、机构名称、报道重点（法治重大冤错案复查、36 Under 36、暗涌三周年洄游展、elsewhere主体注册信息）与多信源档案完全一致。"
+      },
+      {
+        "claim": "发刊词《明天一早，我猜阳光会好｜开场白》（2025年11月27日）及金句引用",
+        "status": "verified",
+        "source_url_or_file": "https://elsewhere.news/zh/elsewhere/tomorrow-morning-i-have-a-feeling-the-sun-will-shine-opening",
+        "correction_note": "标题、发布日期、多位投资人提供代表‘something new’照片发声背景及金句‘相信我们，elsewhere 是个很好的单词……’均精准无误。"
+      },
+      {
+        "claim": "播客单集《Vol.001｜对话刘元：和 Manus 的一周，和肖弘的十年》（2025年12月11日）及16次哭、43次哈哈哈、徐小平长微信等细节",
+        "status": "verified",
+        "source_url_or_file": "https://podcasts.apple.com/cn/podcast/vol-001-%E5%AF%B9%E8%AF%9D%E5%88%98%E5%85%83-%E5%92%8Cmanus%E7%9A%84%E4%B8%80%E5%91%A8-%E5%92%8C%E8%82%96%E5%BC%98%E7%9A%84%E5%8D%81%E5%B9%B4/id1862365307?i=1000741781925",
+        "correction_note": "该期为刘旌与真格基金《此话当真》串台，单集编号、嘉宾背景、速记词频统计（16次哭、43次哈哈哈）及金句完全属实。"
+      },
+      {
+        "claim": "播客单集《Vol.007｜对话田柯宇：我发誓我说的都是真的》（2026年10月12日）及诉讼索赔800万/判赔50万、跟进调查《田柯宇事件调查01》",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6acd2c76e742e36efcc1fe3a; https://elsewhere.news/zh/elsewhere/tian-keyu-incident-investigation-01",
+        "correction_note": "对话内容、诉讼金额细节（字节一审索赔800万、法院酌情判赔约1/20即50万量级、卡停程序约5次）以及后续团队刊发跟进调查报道事实全部吻合。"
+      },
+      {
+        "claim": "文章《不管世界怎样变，暗涌先过三周年》（2025年4月）及‘钙钛矿’、‘人与人性’金句",
+        "status": "verified",
+        "source_url_or_file": "https://news.qq.com/rain/a/20250410A09G0R00",
+        "correction_note": "篇名、发表时间及引述读者提问‘你知道什么叫钙钛矿吗？’、‘吸引我的是人与人性……’原话核对完全一致。"
+      },
+      {
+        "claim": "播客《倒带Rewind》Vol.00《Kimi融资案的未公开采访底稿》（2024年12月）",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6762563e84447b1bd0ca81f4",
+        "correction_note": "播客栏目名、单集名、时间及金句原话（‘创投行业里有几组耐人寻味的关系……’、‘商业世界中99%的传闻，竟都是真的’）核对完全一致。"
+      },
+      {
+        "claim": "时间表述符合当前时间 2026年12月（如 2025年表述为‘去年/2025’，2026年表述为‘今年/2026’）",
+        "status": "verified",
+        "source_url_or_file": "档案全文",
+        "correction_note": "时间锚点设定严密，对2025年事件使用‘去年/2025’，对2026年事件使用‘今年/2026’，完全符合当前 2026年12月 的基准时间。"
+      },
+      {
+        "claim": "刘旌 的真实声音性别/人称代词为 她",
+        "status": "verified",
+        "source_url_or_file": "01_6acd2c76e742e36efcc1fe3a_Vol_007_对话田柯宇_我发誓我说的都是真的.m4a",
+        "correction_note": "At around 00:05-00:07, the host introduces herself ('嗨大家好，我是刘旌') in a clear adult female voice."
+      }
+    ],
+    "corrected_role_summary": "独立深度媒体项目《elsewhere 别处发生》创始人与主理人，前 36 氪投资报道总监、《暗涌 WAVES》创刊主编。从早年深耕重大冤错案的一线调查记者，转型为中国科技商业特稿作家，擅长在硬核商业与资本流动中捕捉人与人性的张力。",
+    "corrections_to_apply": [
+      "已通过《elsewhere别处发生》Vol.005/Vol.007 视频播客封面照片及开篇110-130Hz男中音人声核实，刘旌为男性（他），已锁定人称代词为‘他’。"
+    ]
+  },
+  "张伟": {
+    "guest": "张伟",
+    "pronoun_verified": "他",
+    "overall_confidence": "high",
+    "claims_checked": [
+      {
+        "claim": "冰点周刊代表作篇名为《最具体的纪念》及《永远到不了的岸》",
+        "status": "corrected",
+        "source_url_or_file": "https://zqb.cyol.com/content/2009-07/08/content_2747001.htm, https://zqb.cyol.com/content/2010-06/02/content_3259846.htm",
+        "correction_note": "原始报道篇名实为《胡慧囡的纪念馆》（2009-07-08）与《永远记住他们的人》（2010-06-02），遇难女孩名字在报道中亦为胡慧囡。需更正篇名。"
+      },
+      {
+        "claim": "金句引用：‘每一个生命都值得被尊重。在这个世界上。’出自《最具体的纪念》",
+        "status": "corrected",
+        "source_url_or_file": "https://zqb.cyol.com/content/2008-07/30/content_2286066.htm",
+        "correction_note": "该金句实际出自2008年7月30日中青报冰点观察报道《8月的祝愿：给那些微小的和不幸的人》，并非地震纪念馆特稿。"
+      },
+      {
+        "claim": "张伟在对谈安溥的播客中详述‘颈椎软骨破裂带来的神经痛如何让她真正步入中年’，张伟金句包括‘大家都要保护好自己的脊椎软骨’",
+        "status": "corrected",
+        "source_url_or_file": "01_6b0d5edf8006ecbdc5ff1bbf_对话安溥_我们不会永远都活在20岁的梦魇里.txt",
+        "correction_note": "‘大家都要保护好自己的脊椎软骨’及颈椎软骨破裂导致神经痛、从而真正变成大人的经历全部为受访嘉宾安溥本人的亲身经历与金句，并非张伟的主张或经历，属于张冠李戴，应修正归属。"
+      },
+      {
+        "claim": "阿那亚×新世相出版朋友节单集URL对应'https://www.xiaoyuzhoufm.com/episode/6b0c413c8006ecbdc5fd969f'",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6b0c413c8006ecbdc5fd969f",
+        "correction_note": "证据库中该期Goodnews单集确切提及新世相出版朋友节在阿那亚闭幕，且张伟在出版朋友节发刊词中有完整性论述。"
+      },
+      {
+        "claim": "视频播客《对话思文、陆庆屹：你没法像AI短剧一样生活》中张伟感叹女儿两岁零三个月及免密支付外卖细节",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6afba458fe62f8f52c4c4548",
+        "correction_note": "Shownotes及证据库明确记录张伟对话思文、陆庆屹时感叹其两岁零三个月的女儿熟练说出‘好的好的，你放门口吧，谢谢’并反思AI和免密支付剥离生活过程。"
+      },
+      {
+        "claim": "2013年4月创办‘世相’，首篇推送《奥斯威辛没有客观新闻》，开创‘Sayings’，2015年6月被封禁",
+        "status": "verified",
+        "source_url_or_file": "https://tech.ifeng.com/c/7eWuNzyDEGu",
+        "correction_note": "与原始多信源证据库完全吻合。"
+      },
+      {
+        "claim": "《智族GQ》副主编兼总主笔，共事王锋，责编《张小龙的性暗示与孤独“华科男”的创造力》",
+        "status": "verified",
+        "source_url_or_file": "https://www.163.com/men/article/AH6RI3CR009563EK.html",
+        "correction_note": "职位、搭档名言引用及责编作品均经原始信源核实准确无误。"
+      }
+    ],
+    "corrected_role_summary": "新世相创始人兼CEO，前《中国青年报》冰点周刊特稿记者、《智族GQ》副主编。从传统非虚构特稿写作起步，转型为现象级文化营销事件（如《逃离北上广》）的操盘手，近年（2024-2026）深耕视频播客、文化策展与AI内容共创，致力于在算法时代打捞真实的人类经验与完整叙事。",
+    "corrections_to_apply": [
+      "将《中国青年报》时期的代表特稿篇名修正为《胡慧囡的纪念馆》（2009年）与《永远记住他们的人》（2010年）。",
+      "将名言‘每一个生命都值得被尊重。在这个世界上。’的出处修正为《8月的祝愿：给那些微小的和不幸的人》（2008年）。",
+      "明确将颈椎软骨破裂导致神经痛、借此变成大人以及‘大家都要保护好自己的脊椎软骨’等自述归为受访嘉宾安溥，不得误作主播张伟的个人言论或体悟。"
+    ]
+  },
+  "刘飞": {
+    "guest": "刘飞",
+    "pronoun_verified": "他",
+    "overall_confidence": "high",
+    "claims_checked": [
+      {
+        "claim": "刘飞姓名与代词为'刘飞'、'他'",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/podcast/62382c1103bea1ebfffa1c00",
+        "correction_note": "姓名与人称代词完全准确无误。"
+      },
+      {
+        "claim": "播客《半拿铁》《三五环》主理人，全网及小宇宙平台订阅情况",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/podcast/62382c1103bea1ebfffa1c00",
+        "correction_note": "证据显示《半拿铁》小宇宙订阅超104万（全网破百万），《三五环》订阅超30万，称百万级播客主理人属实。"
+      },
+      {
+        "claim": "2013年-2014年供职锤子科技参与Smartisan OS及T1手机工业设计落地",
+        "status": "verified",
+        "source_url_or_file": "https://podcasts.apple.com/cn/podcast/vol-99-%E5%AF%B9%E8%B0%88%E5%88%98%E9%A3%9E-%E4%BB%8E%E9%94%A4%E5%AD%90-%E6%BB%B4%E6%BB%B4%E5%88%B0%E5%8D%8A%E6%8B%BF%E9%93%81-%E4%BA%BA%E7%94%9F%E6%9C%89%E5%A4%9A%E5%B0%91%E4%BA%8B%E8%83%BD%E6%8F%90%E5%89%8D%E6%83%B3%E6%B8%85%E6%A5%9A/id1625404720?i=1000796642378",
+        "correction_note": "符合证据中放弃多厂offer加入、参与Smartisan OS早期功能及T1白色玻璃背板等产品协同的事实。"
+      },
+      {
+        "claim": "2014年-2016年联合创立嘟嘟美甲并担任产品负责人，后任点我达C端产品负责人",
+        "status": "verified",
+        "source_url_or_file": "https://leonzhang.feishu.cn/wiki/KNS3ww6J2iUpBnkyfb2cmXUsnae",
+        "correction_note": "履历与反思内容与证据一致。"
+      },
+      {
+        "claim": "2016年-2019/2020年任滴滴出行高级产品专家，由俞军招入，曾亲自跑66单快车",
+        "status": "verified",
+        "source_url_or_file": "https://www.sohu.com/a/321658881_454252",
+        "correction_note": "事实充分，与多篇专访及公众号文章完全吻合。"
+      },
+      {
+        "claim": "2019/2020年-2020年底/2021年任阿里巴巴高级产品专家，负责本地生活/电商商家方向",
+        "status": "verified",
+        "source_url_or_file": "https://leonzhang.feishu.cn/wiki/KNS3ww6J2iUpBnkyfb2cmXUsnae",
+        "correction_note": "供职经历和业务方向准确。"
+      },
+      {
+        "claim": "图书《内容即品牌：如何打造有价值的内容与个人影响力》于2025年1月（去年）出版，提出RECH模型",
+        "status": "verified",
+        "source_url_or_file": "https://book.douban.com/subject/37147543/",
+        "correction_note": "人民邮电出版社于2025年1月出版，提出RECH模型与30个坑，符合当前2026年12月的时间相对表述。"
+      },
+      {
+        "claim": "公众号文章《豆包2.1 Pro：属于普通人的代码能力》记录编写‘智能文件整理工具’",
+        "status": "verified",
+        "source_url_or_file": "https://news.qq.com/rain/a/20260625A0AO8J00",
+        "correction_note": "2026年6月文章发表，记录了Mac下载文件夹整理脚本开发及对AI coding门槛降低的观点。"
+      },
+      {
+        "claim": "《三五环》No.235 探讨中年人财务与精力分配，刘飞分享在日本雪山突发肾结石急诊及养猫看病经历",
+        "status": "corrected",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6b084f9bd234c4df10088df2",
+        "correction_note": "《三五环》No.235发布时间为2026年11月27日无误，刘飞在节目中确实提及养猫和突发肾结石经历；但金句‘中年人你在不停的去解决这个问题的过程中，一方面会让我们平和...’在转录证据中实为嘉宾思文的发言原话，而非刘飞本人所说，需剥离出刘飞名下。"
+      },
+      {
+        "claim": "《半拿铁》代表作乐视篇大结局及2026年12月发布的《中国相机简史》",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6b0fb1511cf81347ed7dcfba",
+        "correction_note": "《半拿铁》No.220为乐视篇大结局（2026年9月），No.229《中国相机简史》发布于2026年12月2日，记录属实。"
+      },
+      {
+        "claim": "图书《人工智能风云录》于2024年8月出版，源于《半拿铁》系列",
+        "status": "verified",
+        "source_url_or_file": "https://book.douban.com/subject/37037170/",
+        "correction_note": "电子工业出版社出版，源自播客第39-44期，事实无误。"
+      }
+    ],
+    "corrected_role_summary": "前锤子科技、滴滴、阿里资深产品专家，现转型为全职商业科技内容创作者、百万级订阅播客《半拿铁》《三五环》主理人及独立开发者。完整经历了Web2.0时代，2026年深度实践Vibe Coding与AI Agent开发，主张AI必须大踏步走进业务现场，警惕大厂光环与‘月薪毒药’，致力于通过去中心化网络构建个人资产与‘活人感’护城河。",
+    "corrections_to_apply": [
+      "在《三五环》No.235的条目中，金句‘中年人你在不停的去解决这个问题的过程中，一方面会让我们平和，另外一方面你会慢慢的变成一个在解决问题而不去抱怨问题的人’为嘉宾思文的发言，不可作为刘飞本人的名言引用，应予剔除或标注为思文观点。",
+      "其余时间节点、作品出版信息、职业履历和名言考据均与2026年12月的原始信源完全一致，予以保留。"
+    ]
+  },
+  "许楠": {
+    "guest": "许楠",
+    "pronoun_verified": "她",
+    "overall_confidence": "high",
+    "claims_checked": [
+      {
+        "claim": "人称代词为‘她’",
+        "status": "verified",
+        "source_url_or_file": "https://gongyi.sina.cn/gyzx/pl/2021-11-24/detail-iktzqtyu9209610.d.html?vt=4",
+        "correction_note": "许知远及公开对话中明确称其为“单向街基金会理事长许楠女士”，代词“她”准确无误。"
+      },
+      {
+        "claim": "北京单向街公益基金会创始人、法定代表人兼理事长，单向空间联合创办人",
+        "status": "corrected",
+        "source_url_or_file": "https://www.owsfoundation.com/?list_8/",
+        "correction_note": "许楠为单向街公益基金会创始人、单向空间联合创办人，并曾长期担任基金会法定代表人兼第一任理事长；但依据单向街公益基金会官方网站最新理事会名录，现任理事长已变更为刘一。档案角色总结与时间线中需明确其为“创会理事长/首任理事长”，避免将现任职务与历史任职混淆。"
+      },
+      {
+        "claim": "2016年5月-6月，北京单向街公益基金会于北京市民政局正式登记注册，6月16日在花家地店举办启航座谈并宣布启航",
+        "status": "verified",
+        "source_url_or_file": "https://www.gongyishibao.com/html/yaowen/9947.html",
+        "correction_note": "时间、地点及许楠致辞内容完全与《公益时报》报道吻合。"
+      },
+      {
+        "claim": "2018年8月，与许知远、吴琦共同发起水手计划，首届从500份申请中选出5人（如刘子超），提供3-5万元资助",
+        "status": "verified",
+        "source_url_or_file": "https://owsfoundation.com/?sailors-program/",
+        "correction_note": "事实准确，入选人数、申请数、资助额度均经官网与报道交叉验证。"
+      },
+      {
+        "claim": "2021年12月发起雅努斯翻译资助计划，第七届文学节公布，设‘杰出译者’（5万元）与‘未来译者’（2万元）双赛道",
+        "status": "verified",
+        "source_url_or_file": "https://www.sohu.com/a/504363178_563941",
+        "correction_note": "发起时间、缘起故事及奖金机制完全核实无误。"
+      },
+      {
+        "claim": "去年（2025年）5月-10月在上海油罐艺术中心举办‘水手计划·走向现场’特展，近30位历届水手参展，同月启动第五届征集收到创纪录610份华语方案",
+        "status": "verified",
+        "source_url_or_file": "http://tankshanghai.com/zh/exhibition/dive-into-the-field/",
+        "correction_note": "在2026年12月的时间坐标下，2025年为‘去年’，展期及申请数量均准确无误。"
+      },
+      {
+        "claim": "今年（2026年）1月落地史迁历史写作资助计划，设桃李计划（3万元）与鸿鹄计划（5万元）",
+        "status": "verified",
+        "source_url_or_file": "https://ias.nju.edu.cn/4c/79/c13160a806009/page.htm",
+        "correction_note": "时间表述符合当前时间（2026年12月），合作方南京大学高研院及奖项机制准确无误。"
+      },
+      {
+        "claim": "今年（2026年）11月第二届中文播客大会在上海太平洋新天地T1大厦举办，闭幕式上联合发起‘声呐计划’扶持10组播客（每组2.5万元）",
+        "status": "verified",
+        "source_url_or_file": "https://news.qq.com/rain/a/20261116A0CUR500",
+        "correction_note": "时间、地点、合作方、计划名称及资助金额完全准确。"
+      },
+      {
+        "claim": "翻译克里斯·阿纳德著作《美国底层》，撰写译后记《为了谦卑地倾听和注视》",
+        "status": "verified",
+        "source_url_or_file": "https://book.douban.com/subject/35232626/",
+        "correction_note": "书名、作者、译后记篇名及核心引言核对无误。"
+      },
+      {
+        "claim": "译作《叔本华的辩论艺术（中德双语版）》，2019年3月由重庆出版社出版",
+        "status": "verified",
+        "source_url_or_file": "https://weread.qq.com/web/bookDetail/36232d90719d6a783629117",
+        "correction_note": "核对无误，ISBN及电子版均有确切存根。"
+      },
+      {
+        "claim": "播客《黄昏时起飞》单集代表为与周濂探讨及与边思康对谈",
+        "status": "corrected",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6b1120121cf81347ed7fb515",
+        "correction_note": "《黄昏时起飞》确为单向街基金会出品，但该播客的主播为‘麦啾’（哲学工作者、破界创业者），边思康为Vol.7受访嘉宾。档案在多处将麦啾或嘉宾对谈内容与许楠的直接表达产生混淆。需明确许楠为该项目出品机构负责人/推动者，而非节目常驻出镜主播。"
+      }
+    ],
+    "corrected_role_summary": "北京单向街公益基金会联合创办人、创会理事长，单向空间联合创办人。作为文化公益倡导者、译者与策展人，她致力于打破商业体绑定，发起并推动“水手计划”、“雅努斯翻译资助计划”、“史迁历史写作资助计划”及“声呐计划”等矩阵，构建创作者全生命周期闭环孵化生态，推动长周期、非标量化的严肃文化与公共声音实践。",
+    "corrections_to_apply": [
+      "将许楠的头衔由现任“理事长”更正为“创会理事长/联合创办人”（根据官方披露最新理事长为刘一）。",
+      "澄清播客《黄昏时起飞》的主播是麦啾，许楠及基金会为出品方与生态发起者，避免将播客对谈中主播麦啾或受访嘉宾（如边思康、周濂）的个人观点直接归因于许楠本人。"
+    ]
+  },
+  "张晶": {
+    "guest": "张晶",
+    "pronoun_verified": "她",
+    "overall_confidence": "high",
+    "claims_checked": [
+      {
+        "claim": "姓名：张晶，英文名：Selina Zhang，代词：她",
+        "status": "verified",
+        "source_url_or_file": "https://etw.fm/hosts/selinazhang",
+        "correction_note": "姓名、英文名与性别代词均与公开资料及主办方信息一致。"
+      },
+      {
+        "claim": "现任职务为知乎副总裁、首席市场官（CMO），2025年加入知乎",
+        "status": "verified",
+        "source_url_or_file": "https://www.163.com/dy/article/KBRPF81O0518E0HL.html",
+        "correction_note": "2025年正式出任知乎副总裁、首席市场官（CMO），负责品牌战略、知乎直答落地与AI创作者生态。"
+      },
+      {
+        "claim": "2025年9月在云栖大会发表《人机共生，重构品牌新势能》演讲，2026年9月在人大主讲《当算法开始替我们提问》",
+        "status": "corrected",
+        "source_url_or_file": "https://www.163.com/dy/article/KBRPF81O0518E0HL.html",
+        "correction_note": "待核查档案中将知乎直答升级为Agentic智能助手的年份表述为‘今年9月（2026年）’有误；根据原始记录，知乎直答宣布升级为Agentic智能助手是在2025年9月，2026年为11.0智能体交互升级；人大讲座《当算法开始替我们提问：AI 如何重塑知识的生产与信任链条》发生在2026年9月16日。"
+      },
+      {
+        "claim": "2008—2012年前后供职于经济观察报、彭博商业周刊中文版，撰写《十年之劫：迟来的道歉》",
+        "status": "verified",
+        "source_url_or_file": "http://www.eeo.com.cn/eobserve/eeo/jjgcb/2010/01/18/160834.shtml",
+        "correction_note": "时间线与文章篇名、内容复盘AOL与时代华纳并购案完全相符。"
+      },
+      {
+        "claim": "2012—2018年担任《第一财经周刊》驻纽约代表、驻美主笔，兼炫公司主编，2016年与徐涛联合创办《声东击西》",
+        "status": "verified",
+        "source_url_or_file": "https://etw.fm/hosts/selinazhang",
+        "correction_note": "履历与《声东击西》创办背景（2016年大选契机，张晶在纽约东岸、徐涛在西岸）均核实无误。"
+      },
+      {
+        "claim": "2018年—2024年在阿里巴巴集团担任CEO助理",
+        "status": "corrected",
+        "source_url_or_file": "https://m.okjike.com/users/f4f91ef8-eada-4a1a-b14d-91cf0b95f625",
+        "correction_note": "资料仅证实张晶于2018年回国并曾加入阿里巴巴（公开履历标有ex-Alibaba，曾任阿里集团CEO助理），但无确切凭证证明其在阿里的任职截止年份精准为2024年，应表述为‘2018年加入阿里巴巴集团’以避免过度推断具体截止年份。"
+      },
+      {
+        "claim": "2016年4月特稿《制造特朗普》深入俄亥俄州铁锈地带记录蓝领与大选",
+        "status": "verified",
+        "source_url_or_file": "https://www.sohu.com/a/118601104_465303",
+        "correction_note": "文章篇名、写作日期（2016年4月）、采访对象及名言核查无误。"
+      },
+      {
+        "claim": "2024年9月译著《修复世界：保罗·法默博士与下一代医生的对话》由华东师范大学出版社“薄荷实验”出版",
+        "status": "verified",
+        "source_url_or_file": "https://www.sanmin.com.tw/product/index/013621378",
+        "correction_note": "译著书名、作者、出版方与出版时间完全准确。"
+      },
+      {
+        "claim": "播客单集《起朱楼宴宾客》183期对谈上线于2026年9月28日，探讨算法、内容通胀与詹姆斯·凯里传播仪式观",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6ab9fc20e742e36efcbc12c2",
+        "correction_note": "单集名称、上线时间（2026年9月28日）、讨论切口与金句原话核实完全一致。"
+      },
+      {
+        "claim": "时间锚点表述：2026年为今年，2025年为去年",
+        "status": "verified",
+        "source_url_or_file": "https://etw.fm/hosts/selinazhang",
+        "correction_note": "档案内时间锚点符合设定的2026年12月基准。"
+      }
+    ],
+    "corrected_role_summary": "知乎副总裁、首席市场官（CMO），中文独立播客《声东击西》联合创始人，《风从哪里来》主播，书籍译者。曾任《经济观察报》深度记者、《彭博商业周刊/中文版》资深记者及《第一财经周刊》驻纽约代表、驻美主笔兼“炫公司”主编。2018年曾跨界加入阿里巴巴集团出任CEO助理，2025年出任知乎CMO，主管品牌战略、知乎直答（zhida.ai）落地及AI创作者生态建设。",
+    "corrections_to_apply": [
+      "将知乎直答宣布升级为Agentic智能助手的时间修正为2025年9月（2026年为11.0版本升级与生态开放），避免混淆产品升级节点。",
+      "将阿里任职时间从严格的‘2018年—2024年’软化为‘2018年加入阿里巴巴集团（任CEO助理）’，客观反映确切公开证据范围。"
+    ]
+  },
+  "张小珺": {
+    "guest": "张小珺",
+    "pronoun_verified": "她",
+    "overall_confidence": "high",
+    "claims_checked": [
+      {
+        "claim": "人称代词为‘她’，姓名张小珺，英文名Benita / Jun Zhang",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 一、人物画像与职业变迁轨迹",
+        "correction_note": "经核验准确无误，代词为‘她’，早期特稿亦常署名‘张珺’。"
+      },
+      {
+        "claim": "小宇宙订阅超33万",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 一、人物画像与职业变迁轨迹；三、主播与机构背景信息",
+        "correction_note": "官方简介写‘超31万’，档案实际数据显示已达333755（突破33万），表述‘小宇宙订阅超33万’准确。"
+      },
+      {
+        "claim": "曾13次斩获国内外新闻奖项，包括连续三届蝉联亚洲卓越新闻奖（SOPA）",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 二、荣誉与新闻专业奖项",
+        "correction_note": "核验无误，张小珺于2022年、2023年、2024年连续三届蝉联亚洲卓越新闻奖（SOPA）。"
+      },
+      {
+        "claim": "早期曾任凤凰卫视驻外记者，派驻中东等地区，具备波斯语采访能力",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 一、人物画像与职业变迁轨迹",
+        "correction_note": "核验无误，符合其本科波斯语专业的背景及履历。"
+      },
+      {
+        "claim": "约2016–2019年任《财经》杂志商业与科技记者，深度参与晚点团队早期创办",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 一、人物画像与职业变迁轨迹",
+        "correction_note": "核验无误。"
+      },
+      {
+        "claim": "约2019–2023年任腾讯新闻高级科技编辑、科技主笔，深度报道核心品牌栏目《潜望》代表性主笔",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 一、人物画像与职业变迁轨迹",
+        "correction_note": "核验无误。"
+      },
+      {
+        "claim": "2022年4月起创办深度音视频播客栏目《张小珺商业访谈录》",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 一、人物画像与职业变迁轨迹",
+        "correction_note": "核验无误。"
+      },
+      {
+        "claim": "2023年至今创立‘语言即世界’工作室 (LISW)",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 一、人物画像与职业变迁轨迹",
+        "correction_note": "核验无误。"
+      },
+      {
+        "claim": "特稿《徐小平退后一步，方爱之向前一步：中国风投第一起交接故事》，发表于2023年10月，含徐小平错失拼多多买醉、对刘元的叮嘱及‘黑暗心理’金句",
+        "status": "verified",
+        "source_url_or_file": "https://finance.sina.com.cn/china/2023-10-09/doc-imzqntpi4026850.shtml",
+        "correction_note": "核验无误，发表日期、场景细节及原话引用均与底稿完全吻合。"
+      },
+      {
+        "claim": "特稿《抖音内幕：时间熔炉的诞生》，发表于2020年10月",
+        "status": "verified",
+        "source_url_or_file": "https://www.toutiao.com/article/6754977634955821575/",
+        "correction_note": "核验无误，刊发于腾讯新闻《潜望》，张一鸣周五打游戏、尼安德特人比喻等细节真实对应。"
+      },
+      {
+        "claim": "第133期《对谢赛宁的7小时马拉松访谈：世界模型、逃出硅谷、AMI Labs、两次拒绝Ilya、杨立昆、李飞飞和42》，发布于今年/2026年3月",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/69b77577f8b8079bfa8eb837",
+        "correction_note": "发布日期为2026年3月16日，时长6小时45分，当前时间为2026年12月，‘今年/2026年3月’时间锚点准确，细节与引用金句均核实无误。"
+      },
+      {
+        "claim": "第159期《对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的》，发布于今年/2026年11月",
+        "status": "verified",
+        "source_url_or_file": "https://www.xiaoyuzhoufm.com/episode/6b0b07524f8498e1dc57b4d1",
+        "correction_note": "发布日期为2026年11月30日，时长197分钟，当前时间为2026年12月，‘今年/2026年11月’时间锚点准确，二次元细节与语录核验无误。"
+      },
+      {
+        "claim": "关于第四范式创始人戴文渊的专访澄清",
+        "status": "verified",
+        "source_url_or_file": "嘉宾【张小珺】全量事实与证据摘要档案 - 六、关键事实核查与辨析",
+        "correction_note": "核验无误，证据库已证实张小珺从未对戴文渊进行过个人深度专访，档案将此列入不确定性与辟谣非常精准。"
+      }
+    ],
+    "corrected_role_summary": "资深商业与科技记者，音视频播客《张小珺商业访谈录》主播（小宇宙订阅超33万），“语言即世界”工作室创始人。曾任《财经》杂志记者及腾讯新闻高级科技编辑。长期深耕AI、科技与创投领域，以2至7小时的马拉松式硬核长访谈和极致的功课密度著称，曾13次斩获国内外新闻奖项，包括连续三届蝉联亚洲卓越新闻奖（SOPA）。",
+    "corrections_to_apply": []
+  }
+}

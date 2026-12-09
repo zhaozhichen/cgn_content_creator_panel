@@ -1,0 +1,182 @@
+{
+  "panel_metadata": {
+    "round": "round2_2026",
+    "date": "2026-12",
+    "host": {
+      "name": "赵智沉",
+      "english_name": "Fred Zhao",
+      "role": "Google NYC 软件工程师，AI Innovation and Research (AIR) 团队",
+      "podcast": "选修课",
+      "audience": "Chinese Google Network (CGN) 华人 Google 员工"
+    }
+  },
+  "guests": [
+    {
+      "name": "刘飞",
+      "english_name": "Liu Fei",
+      "pronoun": "他",
+      "role_type": "podcaster_author_product",
+      "organizer_bio": "商业与科技作者，播客《半拿铁》《三五环》主播，微信公众号《刘言飞语》主理人。其播客《半拿铁》在小宇宙平台拥有超 94 万订阅，《三五环》订阅量超 30 万；通过《刘言飞语》已发表 500 余篇原创文章。曾任阿里巴巴、滴滴出行高级产品专家，著有《从点子到产品》。",
+      "websites": [],
+      "podcasts": [
+        {
+          "id": "62382c1103bea1ebfffa1c00",
+          "name": "半拿铁",
+          "relationship": "co_host"
+        },
+        {
+          "id": "5e280fab418a84a0461faa3c",
+          "name": "三五环",
+          "relationship": "host"
+        }
+      ],
+      "search_queries": [
+        "刘飞 锤子科技 滴滴出行 阿里巴巴 产品经理 离职 全职自媒体 经历细节",
+        "刘飞 微信公众号 刘言飞语 代表文章 AI Vibe Coding 独立开发 产品思考 2025 2026",
+        "刘飞 从点子到产品 书评 核心观点 产品方法论 半拿铁 实体书",
+        "刘飞 潇磊 半拿铁 商业沉浮录 叙事方法 创作幕后 代表单集",
+        "刘飞 三五环 播客 近期代表单集 对谈嘉宾 风格 个人表达 2025 2026",
+        "\"刘飞\" 专访 OR 做客播客 xiaoyuzhoufm.com/episode 谈创作 谈离开大厂",
+        "刘飞 人工智能 AI 对产品经理 内容创作者 影响 公开演讲 访谈",
+        "\"刘言飞语\" 刘飞 文章 标题 细节 金句 书单"
+      ]
+    },
+    {
+      "name": "刘旌",
+      "english_name": "Liu Jing",
+      "pronoun": "他",
+      "role_type": "independent_media_journalist",
+      "organizer_bio": "独立媒体项目 elsewhere 创始人，聚焦中国科技、创业与风险投资领域。此前曾担任 36 氪投资报道负责人、《暗涌 WAVES》主编，也曾供职于《澎湃新闻》等多家媒体。",
+      "websites": [
+        "https://elsewhere.news/zh",
+        "https://elsewhere.news"
+      ],
+      "podcasts": [
+        {
+          "id": "68ff657d9c745a6e69da8fcf",
+          "name": "elsewhere 别处发生",
+          "relationship": "founder_host"
+        }
+      ],
+      "search_queries": [
+        "刘旌 个人背景 性别 澎湃新闻 36氪 暗涌 WAVES 职业轨迹",
+        "刘旌 elsewhere 别处发生 创刊词 Maybe wrong always fun 成立背景 2025 2026",
+        "site:elsewhere.news 刘旌 文章 访谈 嘉宾 刘元 Manus 王华东 孟醒 公元 田柯宇",
+        "刘旌 暗涌 WAVES 主编 代表作品 特稿 深度报道 美元VC AI创投 篇名",
+        "刘旌 澎湃新闻 记者时期 代表报道 早年经历 学历",
+        "\"刘旌\" 做客播客 OR 专访 xiaoyuzhoufm.com/episode 谈 暗涌 elsewhere 媒体创业",
+        "刘旌 对 AI 创业 投资人 报道方法论 人的沉浮与欲望 公开观点",
+        "elsewhere 别处发生 播客 特色 节目单集列表 2025 2026"
+      ]
+    },
+    {
+      "name": "许楠",
+      "english_name": "Xu Nan",
+      "pronoun": "她",
+      "role_type": "foundation_translator_cultural_advocate",
+      "organizer_bio": "北京单向街公益基金会创始人兼理事长。作为译者与文化倡导者，她发起了多项扶持青年作家、译者及独立创作者的公益项目，包括已成功举办五届的“水手计划”、雅努斯翻译计划以及史迁历史写作资助计划。",
+      "websites": [
+        "https://owsfoundation.com/",
+        "https://www.owsfoundation.com/"
+      ],
+      "podcasts": [
+        {
+          "id": "6aa918ea350b2c712d29e786",
+          "name": "黄昏时起飞",
+          "relationship": "foundation_produced"
+        },
+        {
+          "id": "641a56fc15e3dbb6fc3545b2",
+          "name": "历史学人",
+          "relationship": "foundation_produced"
+        }
+      ],
+      "search_queries": [
+        "许楠 北京单向街公益基金会 创始人 理事长 职业背景 单向空间 创立 2016",
+        "许楠 译作 美国底层 克里斯·阿纳德 Dignity 翻译过程 豆瓣 书评",
+        "单向街公益基金会 水手计划 第一届 到 第五届 入选者 作品 惠特曼诗句 细节",
+        "雅努斯翻译计划 单向街公益基金会 甲骨文 许楠 入选译者 译作 细节",
+        "史迁历史写作资助计划 许楠 单向街公益基金会 南京大学 细节 资助作品",
+        "许楠 中文播客大会 从耳机到公共生活 声呐计划 黄昏时起飞 历史学人",
+        "\"许楠\" 专访 OR 演讲 OR 对谈 单向街公益基金会 精神文化公益 筹资 困境",
+        "\"许楠\" 做客播客 xiaoyuzhoufm.com/episode 单向街 译者 水手计划",
+        "单向街公益基金会 2025 2026 最新项目 人工智能 AI 人文 讨论"
+      ]
+    },
+    {
+      "name": "张伟",
+      "english_name": "Zhang Wei",
+      "pronoun": "他",
+      "role_type": "media_founder_storyteller",
+      "organizer_bio": "新世相创始人兼 CEO，公司专注于内容创作、文化叙事与品牌营销。此前曾于《智族 GQ》等多家中国头部媒体担任资深编辑职务。自 2015 年创立新世相以来，策划发起了《逃离北上广》、《丢书大作战》等现象级刷屏活动。",
+      "websites": [],
+      "podcasts": [
+        {
+          "id": "60a233b1c865646fd1658e54",
+          "name": "新世相",
+          "relationship": "host"
+        }
+      ],
+      "search_queries": [
+        "张伟 北大中文系 中国青年报 冰点周刊 代表报道 特稿篇名 记者经历",
+        "张伟 智族GQ 副主编 报道总监 代表作 编辑方法论 曾鸣 非虚构",
+        "张伟 世相 微信公众号 2015 创立新世相 逃离北上广 丢书大作战 幕后思考 争议与复盘",
+        "张伟 新世相 近年转型 短片 女性题材 微短剧 商业模式 2024 2025 2026",
+        "张伟 新世相 播客 视频访谈 杜可风 安溥 阎鹤祥 姜思达 王潮歌 周轶君 细节",
+        "\"张伟\" \"新世相\" 做客播客 xiaoyuzhoufm.com/episode 专访 谈创作 谈焦虑",
+        "张伟 对 AI 内容创作 算法 情绪共鸣 真实感 公开观点 演讲 访谈",
+        "张伟 新世相 出版书籍 世相 真实故事 细节 金句"
+      ]
+    },
+    {
+      "name": "张晶",
+      "english_name": "Selina Zhang",
+      "pronoun": "她",
+      "role_type": "platform_exec_media_veteran",
+      "organizer_bio": "知乎副总裁。资深媒体人，先后供职于《经济观察报》、《彭博商业周刊》等，并曾担任《第一财经周刊》驻纽约代表，期间联合创办播客《声东击西》",
+      "websites": [],
+      "podcasts": [
+        {
+          "id": "5e2831ed418a84a046231c00",
+          "name": "声东击西",
+          "relationship": "co_founder_occasional_host"
+        }
+      ],
+      "search_queries": [
+        "张晶 Selina 知乎副总裁 首席市场官 中国人民大学 职业经历 经济观察报 彭博商业周刊 第一财经周刊",
+        "张晶 2016 纽约 第一财经周刊 联合创办 声东击西 徐涛 声动活泼 早期故事",
+        "张晶 知乎 知乎直答 AI 搜索 云栖大会 演讲 专访 2024 2025 2026",
+        "张晶 知乎 真人经验 专业讨论 AI内容 可信赖 社区生态 观点 原话",
+        "\"张晶\" \"声东击西\" xiaoyuzhoufm.com/episode 2025 2026 近期参与单集 算法 AI",
+        "\"张晶\" 知乎 专访 OR 做客播客 xiaoyuzhoufm.com/episode 谈媒体 谈知乎",
+        "知乎直答 2025 2026 最新进展 张晶 公开分享 细节",
+        "张晶 驻纽约记者时期 代表文章 报道 第一财经周刊"
+      ]
+    },
+    {
+      "name": "张小珺",
+      "english_name": "Jun Zhang",
+      "pronoun": "她",
+      "role_type": "tech_journalist_deep_interviewer",
+      "organizer_bio": "资深商业与科技记者，音视频播客《张小珺商业访谈录》主播，在小宇宙平台拥有超 31 万订阅。“语言即世界”工作室创始人，曾任《财经》杂志记者及腾讯新闻高级科技编辑。长期深耕 AI、科技与创投领域。",
+      "websites": [],
+      "podcasts": [
+        {
+          "id": "626b46ea9cbbf0451cf5a962",
+          "name": "张小珺Jùn｜商业访谈录",
+          "relationship": "founder_host"
+        }
+      ],
+      "search_queries": [
+        "张小珺 语言即世界 工作室 维特根斯坦 名字由来 个人背景 财经 腾讯新闻 潜望",
+        "张小珺 人物特稿 代表文章 朱啸虎 杨植麟 王小川 戴文渊 张一鸣 经典细节 白描",
+        "张小珺 商业访谈录 播客 2至7小时 超长对话 邓煜 刘洺堉 xAI 预训练 肖弘 Manus",
+        "张小珺 访谈方法论 如何让嘉宾敞开心扉 提问特点 近期 2025 2026 单集",
+        "张小珺 专访 OR 做客播客 xiaoyuzhoufm.com/episode 谈记者转型 谈语言即世界",
+        "张小珺 对 中美 AI 创业者 大模型 具身智能 时代观察 公开观点 演讲",
+        "张小珺 微信公众号 商业访谈录 代表深度长文 篇名 细节",
+        "张小珺 小宇宙 播客 最受欢迎单集 听众评价 个人表达风格"
+      ]
+    }
+  ]
+}

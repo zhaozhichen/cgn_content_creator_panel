@@ -1,0 +1,100 @@
+{
+  "index": 7,
+  "query": "刘飞 人工智能 AI 对产品经理 内容创作者 影响 公开演讲 访谈",
+  "text": "针对**刘飞（Liu Fei）**在**“人工智能（AI）对产品经理与内容创作者的影响”**这一议题上的深度调研整理如下。报告梳理了他的技术背景、核心观点、原话语录、代表性文章与播客单集，供访谈主持与深度对话参考：\n\n---\n\n### 一、 关键背景与早期线索（少为人知的技术底色）\n1. **学术背景**：刘飞毕业于哈尔滨工业大学，其硕士期间的研究方向正是**机器翻译（NLP/自然语言处理分支）**。这使他在面对 2023 年以来的大语言模型（LLM）浪潮时，并非纯文科视角，而是兼具技术底层认知与资深 C/B 端产品思维。\n2. **职业周期**：\n   * 锤子科技早期产品经理（参与 Smartisan T1 细节打磨）；\n   * 嘟嘟美甲（联合创始人、产品负责人，经历 O2O 补贴大战）；\n   * 点我达（C 端产品负责人）；\n   * 滴滴出行（高级产品专家，司机方向，由俞军招募进组）；\n   * 阿里巴巴（高级产品专家，商家方向）；\n   * 后转型为独立商业与科技作者、茶品牌创业者及头部播客主理人。\n3. **著作线**：\n   * 《从点子到产品：产品经理的价值观与方法论》（电子工业出版社/机械工业出版社）\n   * 《产品思维：从新手到资深产品人》（中信出版集团，2020）\n   * **最新著作**：《内容即品牌：长期主义者的内容创作方法论》（人民邮电出版社，2025 年 1 月出版）\n\n---\n\n### 二、 核心观点与原话语录\n\n#### 1. 关于“AI 与产品经理”：场景论与伪概念警惕\n* **“AI 产品经理是个伪概念”**：\n  刘飞在公众号与专栏中直言：“*一直觉得‘AI 产品经理’是个伪概念，就像你说你是‘Python 产品经理’、‘安卓产品经理’一样，拿技术领域来说没有意义。产品经理是面向用户和应用场景的……别被媒体夸大洗脑觉得要未雨绸缪，产品经理的方法论都不来源于某项技术，都应该来源于用户。*”\n* **产品经理的异化与 AI 替代**：\n  他指出在古典互联网红利消退后，大量产品经理被异化为“包装成产品经理这一名称的需求文档工人”。如果产品经理的日常只是画原型图、写 PRD（产品需求文档），这类纯界面或功能落地工作极易被大模型重塑；而核心能力——**用户模型认知、商业价值拆解、场景定义**，才是不可替代的底层资产。\n* **对 Prompt（提示词工程）的冷思考**：\n  “*撰写 Prompt 总是个短期过渡期的需求，很多搞 Prompt 的项目可能刚出来成果，就要被一套更可控、更有效的模型替代了。*”他认为需求意图的结构化获取与 Agent 的自主工具调用才是演进方向。\n* **痛批“应试型”大模型评测**：\n  在评测主流大模型时，他公开批评很多评测集喜欢用“父母结婚为什么没邀请我”等脑筋急转弯或公务员逻辑题：“*这些评测集更像应试题，不存在真正的‘应用题’。就像学校里的计算机学科学的东西，跟互联网公司里写代码所需要的东西压根不是一回事。未来的 AI 产品一定是面向场景的。*”\n\n#### 2. 关于“AI 与内容创作者”：活人感、主体性与效率杠杆\n* **AI 是生产力杠杆，而非创作主体**：\n  在创作新书《内容即品牌》以及打磨《半拿铁》的长篇商业故事脚本时，刘飞已将大模型深度作为案头研究、公开信息检索、结构梳理和初步排版的辅助工具。他认为月薪是确定性的毒药，而内容创作是直面用户的“作品”，AI 降低了单兵作战（一人公司）的门槛与边际成本。\n* **“活人感”与真人信任是最终壁垒**：\n  针对“AI 生成刘飞和潇磊的声音会不会稀释《半拿铁》”、“AI 能搜资料写稿，创作者还剩下什么”的问题，刘飞在访谈中提出：**技术越平权，信息供给越泛滥，“有人味”和“活人感连接”反倒成为最稀缺的资源**。听众消费播客或深度内容，买单的是创作者在复杂经历后形成的**审美取舍、价值观、情绪陪伴和真实的人际信任**，这些是纯算法生成的内容无法交付的体验差。\n\n---\n\n### 三、 重点文章、播客单集与公开访谈检索清单\n\n#### 1. 微信公众号《刘言飞语》/ 专栏代表篇目\n* **《一年过去了，国产大模型怎样了？——用户视角的12家AI产品评测》**（2024年1月）：\n  刘飞跳出学术 benchmark 刷榜逻辑，以产品经理可用性视角对 12 家主流 AI 进行了任务级真实场景盲测。\n* **《写在33岁的最后一天》**（2023年7月）：\n  阐述“内容即产品”，并直击大模型泡沫：“*创投圈呈现一种怪状：都讨论得热火朝天，谁的大模型有几多参数……却很少看到真正的现象级投资和规模化的创业潮出现。*”\n* **《豆包大模型Seed 2.0，有点不一样》**（2026年3月）：\n  刘飞分享自己用 Prompt 指令让模型完成“小红书长图文排版生成器”的实操过程，探讨 Agent 的 Skills 调度能力如何将 AI 从“聪明的实习生”转变为真正干活的工作流节点。\n* **《聊聊钉钉的悟空：给一个还没人走路的市场卖跑鞋？》**（2026年3月）：\n  拆解 Agent 与传统企业 SaaS 的协同方式，讨论“为 AI 打造原生操作语言”对产品形态的颠覆。\n* **《文心一言发布会咋样？资深产品人@刘飞这样点评》**（2023年3月）：\n  指出早期国产大模型产品形态与现有业务结合生硬的问题。\n\n#### 2. 代表性播客节目及对谈单集\n* **《三五环》相关单集**：\n  * **No.232**：《吴汉坤：AI 时代，演员第一个丢饭碗？》（探讨 AI 短片创作、影视工业与演员主体意识）\n  * **No.227**：《对话叫兽易小星&粉墨：人人都能用AI 拍电影？》（讨论生成式 AI 对影视工业与平民创作者的解构）\n  * **No.226**：《AI 越强，创业者越要回到用户现场》（对话达人营销与出海工具，提出技术平权下“有人味”才是最稀缺资源的论断）\n  * **深度安全算法集**（复盘滴滴大模型与风控算法，探讨识别争执/车内冲突时“优先保障召回率、容忍误判”的技术与伦理取舍）\n* **受访与串台单集**：\n  * **《十字路口》（AI 时代的创作者 Ep01）**：《月薪是最大的毒品 | 对谈「半拿铁」和「三五环」主播刘飞》（深度讲述如何用 AI 辅助写《内容即品牌》、辅助生成《半拿铁》脚本）。\n  * **机核 GCORES《Vol.99 对谈刘飞：从锤子、滴滴到半拿铁，人生有多少事能提前想清楚》**（2026年10月）：刘飞系统复盘硬件、O2O、平台算法时代的职能局限，直面回应“声音被 AI 克隆、脚本被 AI 生成后，播客创作者的核心壁垒是什么”。\n  * **《MacTalk·夜航西飞》Vol.023**：《对话刘飞：做了十年互联网产品经理后，他换了赛道》（与池建强探讨古典产品经理终局、产品成败的度量衡）。\n\n---\n\n### 四、 主持访谈切入点建议（提问抓手）\n1. **技术背景的反差追问**：刘飞硕士研究的是机器翻译（古典 NLP），后来历经移动互联网十年洗礼，再看如今的 Transformer 与大模型狂潮，他如何理解从“符号/统计规则”到“涌现（Emergence）”对产品定义带来的底层哲学冲击？\n2. **“古典产品经理”之死**：他曾提出“如今多数人是包装成产品经理的需求文档工人”，在 Cursor、各类 AI Agent 能够端到端生成代码与原型的当下，普通产品经理如何避免沦为被淘汰的“执行层”？\n3. **内容工业化 vs 活人感**：他在创作《半拿铁》和新书《内容即品牌》时深度拥抱 AI 效率，但又极其强调“有人味”是终极壁垒——创作者应把 AI 的介入边界卡在哪里，才不会导致内容丧失个人灵魂？",
+  "sources": [
+    {
+      "title": "zaih.com",
+      "url": "https://www.zaih.com/falcon/mentors/2bg4dy76t57"
+    },
+    {
+      "title": "huxiu.com",
+      "url": "https://www.huxiu.com/article/1860685.html"
+    },
+    {
+      "title": "gcores.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbcyt6SGvzvIAXKqqrmqhA9AmSiGB-w_A7InsTh-p2N9zxivM8BYGPlPN2HvFxaX-7y5HZhD5jxmBmgqYbAZF_rCahcgRYP3Sqj8hDKOk__QcKQbrO6dTEcA=="
+    },
+    {
+      "title": "xiaoyuzhoufm.com",
+      "url": "https://www.xiaoyuzhoufm.com/episode/634d1382e67030aadb38f8a1"
+    },
+    {
+      "title": "douban.com",
+      "url": "https://read.douban.com/reader/ebook/130476341/"
+    },
+    {
+      "title": "ptpress.com.cn",
+      "url": "https://www.ptpress.com.cn/publishing/book/a1d1112c-d1bd-4f01-a883-757cbe23fc3f"
+    },
+    {
+      "title": "qq.com",
+      "url": "https://weread.qq.com/web/bookDetail/fdf32d30811e81e58g016541"
+    },
+    {
+      "title": "niaogebiji.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZvcF9NS1YFlMZ-ToetwfbPoQw7Q_oPFo041pLdKteC1JCoUJbGFF56U4Gf_nYKyCdrhaT5iOtXNtKiqKdoHKsjVfHEVjmhMQWyMslOnbbYkMcNvUjZb5KNxY0am__EW6vCeRdmXw="
+    },
+    {
+      "title": "qq.com",
+      "url": "https://weread.qq.com/web/reader/38332ce0718625e23831fe7"
+    },
+    {
+      "title": "huxiu.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMZBPAGTryegFAjqBrfLN0BC3Oszdg0Qc6gxpDYewr0c2xWgl-iCMq-W8-SCp69UCNKpy_2YoD6_RwFhook-fAKHInwEEenVbdMdxAW-znaWZYzwjqa9lIH4gOtrWjci4="
+    },
+    {
+      "title": "xiaoyuzhoufm.com",
+      "url": "https://www.xiaoyuzhoufm.com/episode/65f4fc6167649570799cb90c"
+    },
+    {
+      "title": "huxiu.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvZplSehPM_Q5iIkjhqfr6akZdkn_W3vwidjUJBKI2k3tqcxoBIlkWl6y-b02Uydv0eBj30zzRuUHNAASWdQw1prAHiuq0PBg5_97ITH6hxmtULQ446LQV1F154GwXOUY="
+    },
+    {
+      "title": "xiaoyuzhoufm.com",
+      "url": "https://www.xiaoyuzhoufm.com/episode/68d4d74cb4befcf730d9502b"
+    },
+    {
+      "title": "trendsgroup.com.cn",
+      "url": "http://www.trendsgroup.com.cn/2026/0327/229303.shtml"
+    },
+    {
+      "title": "apple.com",
+      "url": "https://podcasts.apple.com/in/podcast/%E4%B8%89%E4%BA%94%E7%8E%AF/id1475113228?l=pa"
+    },
+    {
+      "title": "36kr.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEppcad0lbs2zJ_5gyerzfzAzlJ-oDx1McRf32hAaDb7yqiab37cp6tSv1ca1rC1ZlQ1svBbmHpW1J0HDpmRZNvzXKtN6kjj6-H6hB6NEBii0yi-1kE57dmXrBF"
+    },
+    {
+      "title": "sohu.com",
+      "url": "https://www.sohu.com/a/655502240_624051"
+    },
+    {
+      "title": "apple.com",
+      "url": "https://podcasts.apple.com/cn/podcast/%E4%B8%89%E4%BA%94%E7%8E%AF/id1475113228"
+    },
+    {
+      "title": "podcastaddict.com",
+      "url": "https://podcastaddict.com/podcast/2863611"
+    },
+    {
+      "title": "elsewhere.news",
+      "url": "https://elsewhere.news/zh/crossing/-30-ai-ep01"
+    },
+    {
+      "title": "verywps.com",
+      "url": "https://www.verywps.com/forum.php?mod=viewthread&tid=8038"
+    }
+  ],
+  "search_queries": [
+    "刘飞 从点子到产品 AI 演讲 访谈",
+    "刘飞 半拿铁 三五环 AI 大模型",
+    "刘飞 刘言飞语 AI 人工智能 产品经理",
+    "\"刘言飞语\" \"AI\" site:mp.weixin.qq.com OR \"刘飞\" \"大模型\"",
+    "\"刘飞\" \"大模型\" \"产品经理\" 观点",
+    "\"刘飞\" \"内容即品牌\"",
+    "\"刘飞\" \"三五环\" AI 产品经理"
+  ]
+}

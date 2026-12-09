@@ -1,0 +1,143 @@
+{
+  "index": 1,
+  "query": "张小珺 语言即世界 工作室 维特根斯坦 名字由来 个人背景 财经 腾讯新闻 潜望",
+  "text": "### 一、 核心身份与人物背景\n\n* **人称代词**：**她**（She/Her）。\n* **教育与早期背景**：\n  * **语言基因的起点**：本科毕业于上海外国语大学波斯语专业（系上外为中国援建德黑兰地铁项目人才缺口而设立的首届波斯语专业）。这段语言训练塑造了她对“语言建构认知与世界”的底层思考。\n  * **早期媒体从业**：曾担任凤凰卫视驻外记者（具备直接以波斯语在地采访的经历）。\n* **媒体职业变迁时间线**：\n  * **《财经》杂志时期**：担任商业与科技记者，长期深耕互联网公司调查、资本动态与商业博弈报道。\n  * **腾讯新闻时期**：担任腾讯新闻高级科技编辑、科技主笔，深度报道核心栏目《潜望》的代表性主笔作者。\n  * **独立创作与播客启动（2022年4月起）**：创立深度音视频播客《张小珺商业访谈录》（起初在腾讯新闻首发，后扩展为全网分发）。\n  * **工作室机构化（2023—2024年）**：独立创立**“语言即世界”工作室**（Language Is World Studio，机构邮箱及域名 `lisw.ai`，微信公众号：`语言即世界language is world`）。\n\n---\n\n### 二、 “语言即世界”工作室的名字由来与哲学渊源\n\n1. **哲学母体（路德维希·维特根斯坦）**：\n   * 工作室名称直接脱胎于20世纪哲学家路德维希·维特根斯坦（Ludwig Wittgenstein）在《逻辑哲学论》（*Tractatus Logico-Philosophicus*）中的著名命题：**“我的语言的界限就是我的世界的界限”**（*The limits of my language mean the limits of my world*）。\n2. **AI浪潮中的认知契机**：\n   * 在步入生成式AI（LLM）与AGI浪潮后，张小珺在与前OpenAI智能体（Agent）研究员姚顺雨等学者的交流中受到启发：“语言是人类为了实现泛化而发明出来的工具，这一点比其他东西更本质”。她将这种“语言与认知边界”的哲学转化为了工作室的报道宗旨——**用高密度、严谨的语言去刻画、逼近那些尚未被完全命名的技术与商业新世界**。\n3. **访谈中的“标志性拷问”**：\n   * 在播客结尾的快问快答环节，张小珺常抛出一个固定问题：“我们工作室叫‘语言即世界’，你第一次听到这个名字时在想什么？”\n   * **经典思想交锋案例**：\n     * **游凯超（vLLM核心开发者/Inferact联合创始人）**：回应称五次及以上方程的求根公式无法用有限的四则运算和开根号表达，因此“语言即世界”恰恰说明人类可能只是低维生物，在语言之外存在更高维、不可描述的世界。\n     * **谢赛宁（NYU助理教授/AMI Labs联合创始人）**：在访谈中提出反思，认为业界过度拿“语言即世界”为纯语言模型（LLM）通向AGI站台是片面的；维特根斯坦晚期在《哲学研究》中转向了“语言游戏”，强调意义来自与真实物理世界的实践交互（这也是他选择做世界模型、视觉空间智能的理论支撑）。\n\n---\n\n### 三、 深度特写与调查报道代表作\n\n张小珺在《财经》杂志和腾讯新闻《潜望》期间，以超长周期的独立调查、大量信源交叉验证见长，其代表性特写包括：\n\n* **字节跳动商业与全球化内幕（“字节双部曲”）**：\n  * 《抖音内幕：时间熔炉的诞生》（采访近30位关键当事人，深度复盘字节跳动算法机制与组织机器）\n  * 《TikTok内幕：张一鸣的巨浪征途》\n* **共享经济溃败与残局复盘**：\n  * 《ofo剧中人：我不愿谢幕》\n  * 《穿越废墟：共享单车剧未终》\n* **大厂危机与资本传承调查**：\n  * 《百度最难捱的一夜：五名高管闪电辞职内幕》\n  * 《徐小平退后一步，方爱之向前一步：中国风投第一起交接故事》\n* **宏观创投周期反思**：\n  * 《风投，大转弯》\n  * 《仅仅是昨天：我们亲历的萧条、繁荣和时代》\n* **重磅人物思想录**：\n  * 《陆奇的大模型世界观》（《陆奇最新演讲实录—我的大模型世界观》）\n  * 《王石：老人与海》\n\n---\n\n### 四、 播客《张小珺商业访谈录》核心机制与标志性单集\n\n该节目的显著标签是**“2至7小时超长马拉松对话”**，反碎片化，保留技术论文领读与复杂推导。\n\n#### 1. 行业出圈与重磅单集（篇名完全核实）\n* **第87集**：《对李想的3小时访谈（播客版）：宅男、AI、家庭、游戏和天梯》（李想系统复盘MEGA失利、雷军造车、基座大模型与智驾L4的融合）\n* **特别访谈（长达近7小时）**：《对谢赛宁的7小时马拉松访谈：世界模型、逃出硅谷、AMI Labs、两次拒绝Ilya、杨立昆、李飞飞和42》（单集文字版为《对话谢赛宁：逃出硅谷！》）\n* **第159集**：《对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的》（探讨AI证明高深数学、Math of AI边界与青年学者心境）\n* **第148集**：《对游凯超3小时访谈：开源Infra、和模型Co-design 、“如果vLLM失败，我们会后悔一辈子”》\n* **第156集**：《对影之刃零梁其伟的6小时访谈：3A动作游戏、武侠、“最强者是朴实的”，“世界没有敌人，只有你和你的另一个自己”》（命名为播客新作《侠》）\n* **第95集**：《对Manus创始人肖弘的3小时访谈：世界不是线性外推，做博弈中的重要变量》\n* **AI路线大论战系列**：\n  * 对话朱啸虎（《朱啸虎讲了一个中国现实主义AIGC故事》，后连载为多期对话）\n  * 对话王小川（《王小川想提出中国AGI第三种可能性》，王小川系统回应朱啸虎对于大模型创业的质疑）\n* **全球技术领袖独家对话**：\n  * 《对话以太坊Vitalik：世界不该落入AI只手遮天的权力王国》\n  * 《和作家马拉比聊〈The Power Law〉：硅谷风投的起源、秘密和大人物肖像》\n* **“技术之美 / 领读技术报告”硬核论文解读系列**：\n  * 第89集：《逐句讲解DeepSeek-R1、Kimi K1.5、OpenAI o1技术报告——“最优美的算法最干净”》\n  * 第94集：《逐篇讲解DeepSeek、Kimi、MiniMax注意力机制新论文——“硬件上的暴力美学”》\n  * 第152集：《领读Kimi K3技术报告：从架构创新聊起，注意力美学、多教师蒸馏和开源MoE》\n\n---\n\n### 五、 荣誉与新闻奖项（官方认证数据）\n\n张小珺曾 **13次** 获得国内外专业新闻报道奖项：\n1. **亚洲卓越新闻奖（SOPA Awards）**：被称为“亚洲普利策”，于 **2022年、2023年、2024年连续三届** 获奖。\n2. **全球真实故事奖（True Story Award）**：2023年入围该国际非虚构与深度新闻大奖（瑞士举办）。\n3. **金字节奖**：7次荣获今日头条/字节跳动设立的“金字节”科技特写报道奖。\n4. **腾讯新闻年度奖**：2次获得腾讯新闻“致敬深度”年度重磅报道荣誉。\n\n---\n\n### 六、 张小珺本人的核心观点与原话金句\n\n1. **关于播客创立初心（发刊词与简介核心句）**：\n   > “如果我的访谈能陪你走一段孤独的未知的路，也许有一天可以离目的地更近一点，我就很温暖。”\n2. **关于为何坚持数小时的“超长对话”而非短视频/公关提纲**：\n   > “短对话只能获得‘已经想好的回答’。超长对话让嘉宾进入‘思考-表达’的自然节奏，在第3-4个小时往往会说出最有价值的内容——那些平时被礼貌和时间压力过滤掉的真实想法。”\n3. **关于深度记录时代与痛苦的意义**：\n   > “痛苦是累加的，战争之下的努力太值得诉说。”\n4. **关于自我精神图腾（波斯神话隐喻）**：\n   > “我们是Simurgh（波斯神话中的神鸟），浴火重生后更加辉煌灿烂。”",
+  "sources": [
+    {
+      "title": "sina.cn",
+      "url": "https://www.sina.cn/news/detail/5251257298322305.html"
+    },
+    {
+      "title": "csdn.net",
+      "url": "https://blog.csdn.net/qq_42255328/article/details/160473029"
+    },
+    {
+      "title": "csdn.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtdMbCABufQpdp68H0rJcxQw9wgZQzrBcQ1jUrsRrDpfXWTP3wsmj-twHtGShCRcxRI-XNCxk-W-qc3-rmPZSdTaAlaChX0XkcbX5WihEOYF2FZ6Vs16bLqXmuiM8tbcmawXNunc2wcAzSkEH0nCiBsw=="
+    },
+    {
+      "title": "vel.life",
+      "url": "https://idealstate.vel.life/zhang-xiaojun/"
+    },
+    {
+      "title": "apple.com",
+      "url": "https://podcasts.apple.com/us/podcast/68-%E5%92%8Cminimax%E5%A4%A9%E4%BD%BF%E6%8A%95%E8%B5%84%E4%BA%BA%E8%81%8A-minimax%E5%B9%95%E5%90%8E%E6%95%85%E4%BA%8B%E5%92%8C%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%B5%84%E6%9C%AC%E6%89%91%E5%85%8B%E7%89%8C/id1634356920?i=1000658518380&l=zh-Hant-TW"
+    },
+    {
+      "title": "wav.pub",
+      "url": "https://wav.pub/p/e1efcd4d-47d3-4ada-9a1f-069d7758bc21?page=4"
+    },
+    {
+      "title": "apple.com",
+      "url": "https://podcasts.apple.com/us/podcast/%E5%BC%A0%E5%B0%8F%E7%8F%BAj%C3%B9n-%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/id1634356920?l=ar"
+    },
+    {
+      "title": "reddit.com",
+      "url": "https://www.reddit.com/r/linguistics/comments/lscl3d/what_did_wittgenstein_really_mean_when_he_said/?tl=zh-hans"
+    },
+    {
+      "title": "xiaoyuzhoufm.com",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6a66ed17a3fec224d5a3f744"
+    },
+    {
+      "title": "toutiao.com",
+      "url": "https://www.toutiao.com/article/7667478147318825478/"
+    },
+    {
+      "title": "sina.cn",
+      "url": "https://www.sina.cn/news/detail/5371244998561774.html"
+    },
+    {
+      "title": "csdn.net",
+      "url": "https://blog.csdn.net/FRIEDHELM02/article/details/159511041"
+    },
+    {
+      "title": "podcasts.com",
+      "url": "https://podcasts.com/podcast/%E5%BC%A0%E5%B0%8F%E7%8F%BAj%C3%B9n-oBX8L"
+    },
+    {
+      "title": "sina.com.cn",
+      "url": "https://finance.sina.com.cn/china/2023-10-09/doc-imzqntpi4026850.shtml"
+    },
+    {
+      "title": "apple.com",
+      "url": "https://podcasts.apple.com/tw/podcast/87-%E5%AF%B9%E6%9D%8E%E6%83%B3%E7%9A%843%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88-%E6%92%AD%E5%AE%A2%E7%89%88-%E5%AE%85%E7%94%B7-ai-%E5%AE%B6%E5%BA%AD-%E6%B8%B8%E6%88%8F%E5%92%8C%E5%A4%A9%E6%A2%AF/id1634356920?i=1000682413116"
+    },
+    {
+      "title": "ifeng.com",
+      "url": "https://finance.ifeng.com/c/8fhnPZua5Yd"
+    },
+    {
+      "title": "xgoose.org",
+      "url": "https://reducer.xgoose.org/items/43"
+    },
+    {
+      "title": "apple.com",
+      "url": "https://podcasts.apple.com/us/podcast/159-%E5%AF%B9%E6%95%B0%E5%AD%A6%E5%AE%B6%E9%82%93%E7%85%9C%E7%9A%843%E5%B0%8F%E6%97%B6%E8%AE%BF%E8%B0%88-%E4%BD%A0%E4%BC%9A%E6%98%AF%E6%9C%80%E5%90%8E%E7%9A%84-%E7%BA%AF%E4%BA%BA%E7%B1%BB-%E8%8F%B2%E5%B0%94%E5%85%B9%E5%A5%96%E5%BE%97%E4%B8%BB%E5%90%97-%E6%88%91%E6%83%B3%E6%81%90%E6%80%95%E6%98%AF%E7%9A%84/id1634356920?i=1000804751542&l=zh-Hans-CN"
+    },
+    {
+      "title": "wav.pub",
+      "url": "https://wav.pub/e/WPTK_OVjK3M3MiM7jkN9v"
+    },
+    {
+      "title": "poddtoppen.se",
+      "url": "https://poddtoppen.se/podcast/1634356920/%E5%BC%A0%E5%B0%8F%E7%8F%BAj%C3%B9n%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95/55-%E4%B8%8E%E5%B0%8Flin%E7%9A%84%E7%BA%BF%E4%B8%8B%E6%B4%BB%E5%8A%A8%E4%B8%8D%E5%8F%AF%E6%8E%A7%E5%91%A8%E6%9C%9F%E4%B8%AD%E6%8F%90%E9%AB%98%E5%BE%AE%E5%B0%8F%E4%B8%AA%E4%BD%93%E7%9A%84%E7%94%9F%E5%91%BD%E8%B4%A8%E9%87%8F"
+    },
+    {
+      "title": "apple.com",
+      "url": "https://podcasts.apple.com/gb/podcast/podcast/id1634356920/episodes"
+    },
+    {
+      "title": "rephonic.com",
+      "url": "https://rephonic.com/podcasts/zhang-xiao-jun-jun"
+    },
+    {
+      "title": "github.com",
+      "url": "https://github.com/learner20230724/zhangxiaojun-transcripts"
+    },
+    {
+      "title": "feishu.cn",
+      "url": "https://aigcreative.feishu.cn/wiki/I3ypww9oEixzJJksbvlcrmCNnVc"
+    },
+    {
+      "title": "gyitcw.com",
+      "url": "https://www.gyitcw.com/"
+    },
+    {
+      "title": "tmtpost.com",
+      "url": "https://www.tmtpost.com/6359601.html"
+    },
+    {
+      "title": "apple.com",
+      "url": "https://podcasts.apple.com/us/podcast/94-%E9%80%90%E7%AF%87%E8%AE%B2%E8%A7%A3deepseek-kimi-minimax%E6%B3%A8%E6%84%8F%E5%8A%9B%E6%9C%BA%E5%88%B6%E6%96%B0%E8%AE%BA%E6%96%87-%E7%A1%AC%E4%BB%B6%E4%B8%8A%E7%9A%84%E6%9A%B4%E5%8A%9B%E7%BE%8E%E5%AD%A6/id1634356920?i=1000695371246&l=pt-BR"
+    },
+    {
+      "title": "scribd.com",
+      "url": "https://www.scribd.com/document/951794610/89-%E9%80%90%E5%8F%A5%E8%AE%B2%E8%A7%A3DeepSeek-R1-Kimi-K1-5-OpenAI-o1%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A-%E6%9C%80%E4%BC%98%E7%BE%8E%E7%9A%84%E7%AE%97%E6%B3%95%E6%9C%80%E5%B9%B2%E5%87%80-%E5%BC%A0%E5%B0%8F%E7%8F%BAJu-n-%E5%95%86%E4%B8%9A%E8%AE%BF%E8%B0%88%E5%BD%95-%E5%8E%9F%E6%96%87"
+    },
+    {
+      "title": "xiaoyuzhoufm.com",
+      "url": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962"
+    },
+    {
+      "title": "csdn.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUgH7oo-3ZJOesqxrubpOpzV3zC8mo68DLPe4d2qGBEgcLf-JjwWRYNpBt-wEjl7odNJXNeo4-p4O3gUJvCrFNdZiahrcukeKWoWeFuqS0EFIcTssInNAClSebYbOOp39oLpka0JsDn7l6xs6nuaxO"
+    }
+  ],
+  "search_queries": [
+    "\"语言即世界\" \"张小珺\" 发刊词 OR 创刊词 OR 为什么叫",
+    "\"张小珺\" SOPA 获奖作品",
+    "\"张小珺\" \"波斯语\"",
+    "张小珺 个人简介 经历 财经 腾讯新闻 潜望",
+    "\"语言即世界\" \"张小珺\" 名字",
+    "张小珺 腾讯新闻 潜望 代表作 文章名",
+    "\"张小珺\" SOPA 2022 OR 2023 OR 2024 篇名",
+    "张小珺 语言即世界 维特根斯坦",
+    "\"张小珺\" 腾讯 财经 潜望 履历",
+    "\"张小珺\" 金字节奖 篇名",
+    "\"张小珺\" 财经杂志 文章",
+    "\"张小珺\" \"北京大学\"",
+    "\"张小珺\" \"全球真实故事奖\"",
+    "\"语言即世界\" \"张小珺\" 维特根斯坦"
+  ]
+}

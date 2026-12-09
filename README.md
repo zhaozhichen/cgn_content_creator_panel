@@ -1,234 +1,71 @@
 # CGN Content Creator Panel
 
-Research and interview preparation materials for the CGN Content Creator Panel discussion at Google NYC.
+Research, fact-verification, and host script preparation materials for the **Chinese Google Network (CGN) Content Creator Panel** at Google NYC.
 
 ## Overview
 
-This project contains automated scripts and comprehensive research materials for preparing a panel discussion with 7 prominent Chinese content creators. The project uses AI-powered analysis (Google Gemini API) to extract insights from podcast transcriptions and generate customized interview questions and outlines.
+The repository supports two rounds of panel preparation:
+- **Round 2 (December 2026) — `scripts/v2/`**: Upgraded multi-source research and verification pipeline designed for a diverse panel spanning podcast hosts, independent investigative media, cultural philanthropy/translation, content/brand storytelling, and knowledge platforms.
+- **Round 1 (2025) — `archive/round1_2025/`**: Preserved outputs and research notes from the inaugural panel (including [archive/round1_2025/outputs/interview_outline.md](archive/round1_2025/outputs/interview_outline.md), used as the host's first-person style template).
 
-## Project Structure
+## Round 2 Panel Guests (Dec 2026)
 
-```
-.
-├── scripts/              # Automation scripts
-│   ├── download_podcasts_simple.py    # Download podcast episodes from Xiaoyuzhou FM
-│   ├── transcribe_with_gemini.py      # Transcribe audio using Gemini API
-│   ├── analyze_transcriptions.py      # Analyze transcriptions to extract host insights
-│   ├── analyze_other_guests.py        # Analyze information for non-podcast guests
-│   ├── design_interview_questions.py  # Design customized interview questions
-│   ├── complete_research_and_outline.py  # Generate research notes and interview outline
-│   ├── process_new_podcasts.py       # Process new podcasts (transcription + analysis)
-│   └── ...                            # Additional utility scripts
-├── outputs/              # Generated output files
-│   ├── research_notes.md              # Comprehensive research notes for all 7 guests
-│   ├── interview_outline.md           # Complete interview outline with timing and questions
-│   ├── interview_questions.json       # Structured interview questions (JSON format)
-│   ├── guest_profiles_zh.md          # Guest profile cards (Chinese)
-│   ├── guest_profiles_en.md           # Guest profile cards (English)
-│   ├── guest_profiles_bilingual.md    # Guest profile cards (Bilingual)
-│   └── guest_profiles.json           # Guest profiles (JSON format)
-├── research/             # Research data and analysis
-│   ├── host_insights_analysis.json    # Detailed host insights from podcast analysis
-│   ├── host_insights_summary.md       # Summary of host insights
-│   ├── other_guests_analysis.json     # Analysis of non-podcast guests
-│   ├── other_guests_summary.md        # Summary of other guests
-│   ├── guest_info_structure.json     # Guest information structure
-│   └── guest_info_collection.md      # Guest information collection guide
-├── podcasts/             # Downloaded podcast audio files (not in git)
-├── transcriptions/       # Transcribed podcast texts (in git)
-└── requirements.txt     # Python dependencies
+1. **刘飞 (Liu Fei)** — 商业与科技内容创作者，播客《半拿铁 | 商业沉浮录》《三五环》主播，微信公众号《刘言飞语》主理人，著有《从点子到产品》《产品思维》《内容即品牌》；前锤子科技产品经理、嘟嘟美甲联合创始人、滴滴出行及阿里巴巴高级产品专家。
+2. **刘旌 (Liu Jing)** — 独立媒体与视频播客项目《elsewhere 别处发生》（`elsewhere.news`）创始人兼主理人；前 36 氪投资报道总监、《暗涌 WAVES》创刊主编，曾任《东方早报》《澎湃新闻》法治调查记者。
+3. **许楠 (Xu Nan)** — 北京单向街公益基金会（`owsfoundation.com`）创办人兼创会理事长、单向空间联合创办人，图书译者（克里斯·阿纳德《美国底层》、叔本华《叔本华的辩论艺术》）；联合发起“水手计划”（五届）、“雅努斯翻译资助计划”、“史迁历史写作资助计划”、中文播客大会与“声呐计划”，基金会出品《历史学人》《黄昏时起飞》。
+4. **张伟 (Zhang Wei)** — 新世相创始人兼 CEO，《新世相》视频播客主播；曾任《中国青年报·冰点周刊》记者/编辑、《博客天下》执行主编、《智族 GQ》副主编兼主笔；2015 年创立新世相，策划《逃离北上广》《丢书大作战》及“新世相 AI”创意厂牌。
+5. **张晶 (Selina Zhang)** — 知乎副总裁兼首席市场官（CMO），《声东击西》联合创始人；曾任《经济观察报》《彭博商业周刊》记者、《第一财经周刊》驻纽约代表；译有保罗·法默《修复世界》。
+6. **张小珺 (Jun Zhang)** — 资深商业与科技记者，音视频播客《张小珺Jùn｜商业访谈录》主播，“语言即世界”工作室创始人；曾任凤凰卫视驻外记者、《财经》杂志记者、腾讯新闻《潜望》高级科技编辑/主笔，三届亚洲卓越新闻奖（SOPA）得主。
+
+## V2 Multi-Source Pipeline Architecture
+
+Because several Round 2 guests are primarily writers, editors, translators, charity leaders, or platform executives rather than pure podcasters, `scripts/v2/` expands far beyond podcast-only audio analysis:
+
+```text
+scripts/
+├── run_round2.py                  # End-to-end Round 2 orchestrator
+└── v2/
+    ├── gemini_client.py           # Central ai.env loader, dual-key quota pool, v1beta + Interactions API
+    ├── collect_sources.py         # Parallel Google Search grounding + redirect resolution + GB18030-safe web crawler
+    ├── collect_podcasts.py        # Xiaoyuzhou __NEXT_DATA__ scraper + guest-appearance finder + strategic ffmpeg chunk transcription
+    ├── analyze_and_verify.py      # Full-corpus synthesis + anti-hallucination fact-check gate + multimodal pronoun verification
+    └── generate_deliverables.py   # Generates host introductions, homework cards, panel outline & profiles
 ```
 
-## Features
+### Key Improvements Over Round 1
+- **Centralized Model Roles (`~/ktizo/ktizo_io/config/ai.env`)**: Uses `GEMINI_TEXT_MODEL` (`gemini-3.5-flash-lite`), `GEMINI_MULTIMODAL_MODEL` (`gemini-3.8-flash`), `GEMINI_QUALITY_MODEL` (`gemini-3.1-pro-preview`), and `GEMINI_TRANSCRIPTION_MODEL` (`gemini-3.5-transcribe`) with zero silent model fallbacks and round-robin dual API key rotation.
+- **Broad Primary-Source Acquisition**: Crawls guest-owned sites (`elsewhere.news`, `owsfoundation.com`), news archives (`zqb.cyol.com`, `thepaper.cn`, `36kr.com`, `eeo.com.cn`), book pages (`book.douban.com`), and external podcast guest appearances alongside owned podcasts.
+- **Surgical Long-Audio Transcription**: Uses `ffprobe`/`ffmpeg` to capture opening 25 minutes + closing 15 minutes of long-form episodes (>45m) and transcribes via `/v1beta/interactions` (`gemini-3.5-transcribe`) with speaker diarization.
+- **Anti-Hallucination & Multimodal Fact-Check Gate**: Cross-checks titles, dates (anchored to December 2026), speaker attributions, and pronouns (including direct inspection of podcast episode covers and opening voice audio) before rendering outputs.
 
-- **Automated Podcast Download**: Downloads episodes from Xiaoyuzhou FM (小宇宙)
-- **Audio Transcription**: Uses Google Gemini 2.5 Flash API for Chinese audio transcription with speaker identification
-- **Semantic Analysis**: Extracts insights using Gemini API semantic analysis across multiple dimensions:
-  - Professional observations
-  - Content creation philosophy
-  - Industry insights
-  - Personal views
-  - Discussion topics
-  - Expression style
-- **Guest Research**: Collects and analyzes information about all panel guests
-- **Interview Design**: Generates customized interview questions and outlines based on analysis
-- **Multi-language Support**: Generates bilingual (Chinese/English) guest profiles
+## Key Deliverables (`outputs/`)
 
-## Panel Guests
+- **`outputs/host_introductions_round2.md`** — Primary host script: 6 zero-cliché, first-person panel introductions matching the host's authentic voice, tailored main & backup questions, and clickable "homework check" reading/listening cards.
+- **`outputs/interview_outline.md`** — Complete Round 2 panel outline (`时间分配`, `开场介绍`, `关于 Google` icebreaker, `定向介绍与问题`, `Agentic AI` closing, `QA`).
+- **`outputs/research_notes.md`** — Comprehensive fact-checked multi-source research dossiers (`research/round2_2026/guest_dossiers.md`).
+- **`outputs/guest_profiles_zh.md` & `outputs/guest_profiles.json`** — Concise guest profile cards and structured metadata.
 
-1. **黄俊杰 (Junjie Huang)**
-   - 晚点LatePost联合创始人兼总编辑
-   - Podcast: 晚点聊 LateTalk
-   - Focus: In-depth business reporting in internet and technology sectors
+## Setup & Usage
 
-2. **李路野 (Luye Li)**
-   - 「有知有行」市场经理
-   - Podcast: 知行小酒馆
-   - Focus: Investment understanding and long-term investment practices
-
-3. **李翔 (Xiang Li)**
-   - 资深媒体人，「高能量」播客创始人兼主播，《详谈》系列作者
-   - Podcast: 高能量
-   - Focus: Business observations and contemporary business history
-
-4. **翁放 (David Weng)**
-   - 财经评论人、内容创作者，「起朱楼宴宾客」播客主播
-   - Podcast: 起朱楼宴宾客
-   - Focus: Investment and finance insights
-
-5. **潘乱 (Luan Pan)**
-   - 自媒体人，「乱翻书」播客创始人兼主播
-   - Podcast: 乱翻书
-   - Focus: Business and technology commentary (famous for "腾讯没有梦想" article)
-
-6. **曾鸣 (Ming Zeng)**
-   - 独立媒体「正面连接」创始人
-   - Podcast: 正面连接
-   - Focus: In-depth non-fiction and feature storytelling
-
-7. **张晶 (Selina Zhang)**
-   - 知乎副总裁
-   - Focus: Content platform operations and community building
-
-## Output Files
-
-### Main Outputs (`outputs/`)
-
-- **`research_notes.md`** - Comprehensive research notes for all 7 guests, including:
-  - Professional observations
-  - Content creation philosophy
-  - Industry insights
-  - Based on analysis of 10 podcast episodes per host
-
-- **`interview_outline.md`** - Complete interview outline with:
-  - Time allocation (1 hour total)
-  - Customized questions for each guest
-  - General questions about Google and AI
-  - Discussion points and rationale
-
-- **`interview_questions.json`** - Structured interview questions in JSON format:
-  - Custom questions for each guest
-  - Google-related questions
-  - AI-related questions
-  - Rationale and key discussion points
-
-- **`guest_profiles_*.md`** - Guest profile cards in multiple formats:
-  - Chinese version (`guest_profiles_zh.md`)
-  - English version (`guest_profiles_en.md`)
-  - Bilingual version (`guest_profiles_bilingual.md`)
-  - JSON format (`guest_profiles.json`)
-
-### Research Data (`research/`)
-
-- **`host_insights_analysis.json`** - Detailed JSON analysis of podcast hosts
-- **`host_insights_summary.md`** - Summary of host insights
-- **`other_guests_analysis.json`** - Analysis of non-podcast guests
-- **`other_guests_summary.md`** - Summary of other guests
-- **`guest_info_structure.json`** - Guest information structure and metadata
-- **`guest_info_collection.md`** - Guide for collecting guest information
-
-## Setup
-
-1. **Install dependencies:**
-```bash
-pip install -r requirements.txt
-```
-
-2. **Configure API keys:**
-   - Create a `.env` file (see `.env.example`)
-   - Set `GEMINI_API_KEY` environment variable:
+1. **Install dependencies**:
    ```bash
-   export GEMINI_API_KEY='your-api-key-here'
+   pip install -r requirements.txt
    ```
-   Or add to `.env` file:
+   Requires `ffmpeg` and `ffprobe` on `PATH` for audio chunking.
+
+2. **Configure `.env`** (gitignored; copy from `.env.example` and never commit keys):
+   ```ini
+   KTIZO_AI_ENV=/home/tensor/ktizo/ktizo_io/config/ai.env
+   GEMINI_API_KEYS=your-key-1,your-key-2
+   GEMINI_API_KEY=your-key-1
    ```
-   GEMINI_API_KEY=your-api-key-here
+
+3. **Run the Round 2 pipeline**:
+   ```bash
+   PYTHONPATH=scripts python3 scripts/run_round2.py
+   # Or run individual stages:
+   PYTHONPATH=scripts python3 -m v2.collect_sources
+   PYTHONPATH=scripts python3 -m v2.collect_podcasts --max-episodes 12 --max-transcribe 1
+   PYTHONPATH=scripts python3 -m v2.analyze_and_verify
+   PYTHONPATH=scripts python3 -m v2.generate_deliverables
    ```
-
-3. **Install Python dependencies:**
-   - `google-generativeai` - For Gemini API
-   - `python-dotenv` - For environment variable management
-   - `requests` - For HTTP requests
-   - `beautifulsoup4` - For HTML parsing
-
-## Usage
-
-### Complete Workflow
-
-Run the complete automated workflow:
-```bash
-python3 scripts/auto_complete_workflow.py
-```
-
-### Individual Steps
-
-1. **Download podcasts:**
-```bash
-python3 scripts/download_podcasts_simple.py
-```
-
-2. **Transcribe audio:**
-```bash
-python3 scripts/transcribe_with_gemini.py
-```
-
-3. **Analyze transcriptions:**
-```bash
-python3 scripts/analyze_transcriptions.py
-```
-
-4. **Analyze other guests:**
-```bash
-python3 scripts/analyze_other_guests.py
-```
-
-5. **Generate research notes and outline:**
-```bash
-python3 scripts/complete_research_and_outline.py
-```
-
-6. **Design interview questions:**
-```bash
-python3 scripts/design_interview_questions.py
-```
-
-## Analysis Methodology
-
-The project uses Google Gemini API for semantic analysis of podcast transcriptions. The analysis focuses on:
-
-1. **Professional Observations**: Industry insights and professional perspectives
-2. **Content Creation Philosophy**: Approaches to content creation and storytelling
-3. **Industry Insights**: Observations about relevant industries
-4. **Personal Views**: Personal opinions and values
-5. **Discussion Topics**: Topics frequently discussed
-6. **Expression Style**: Communication and expression characteristics
-
-Each podcast host has 10 episodes analyzed to ensure comprehensive understanding.
-
-## Data Sources
-
-- **Podcasts**: Downloaded from Xiaoyuzhou FM (小宇宙)
-  - 晚点聊 (LateTalk)
-  - 知行小酒馆
-  - 高能量
-  - 起朱楼宴宾客
-  - 乱翻书
-  - 正面连接
-
-- **Guest Information**: Collected from public sources and verified
-
-## Notes
-
-- Audio files (MP3) are excluded from the repository (see `.gitignore`)
-- Transcription files (`.txt`) are included in the repository
-- All analysis uses Google Gemini API for semantic understanding
-- The project maintains accuracy through cross-validation and error correction
-- Guest information has been verified and corrected based on authoritative sources
-
-## Repository
-
-GitHub: https://github.com/zhaozhichen/cgn_content_creator_panel
-
-## License
-
-This project is for internal use by Chinese Google Network (CGN) for panel discussion preparation.
