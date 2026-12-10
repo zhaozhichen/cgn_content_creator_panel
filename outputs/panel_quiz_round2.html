@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CGN Content Creator Panel · 嘉宾典故问答</title>
+  <style>
+    :root {
+      --g-blue: #4285f4;
+      --g-red: #ea4335;
+      --g-yellow: #fbbc05;
+      --g-green: #34a853;
+      --bg: #0b0f17;
+      --surface: #131a26;
+      --surface-elevated: #192233;
+      --surface-hover: #1f2b40;
+      --border: rgba(255, 255, 255, 0.11);
+      --border-strong: rgba(255, 255, 255, 0.22);
+      --text: #f3f6fc;
+      --text-muted: #9aa7bd;
+      --text-soft: #dce4f2;
+      --stem-highlight-bg: rgba(66, 133, 244, 0.22);
+      --correct-bg: rgba(52, 168, 83, 0.18);
+      --correct-border: #34a853;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", Roboto, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      line-height: 1.55;
+    }
+
+    .google-bar {
+      height: 5px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      flex-shrink: 0;
+    }
+    .google-bar span:nth-child(1) { background: var(--g-blue); }
+    .google-bar span:nth-child(2) { background: var(--g-red); }
+    .google-bar span:nth-child(3) { background: var(--g-yellow); }
+    .google-bar span:nth-child(4) { background: var(--g-green); }
+
+    .topbar {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 22px 28px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .topbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: clamp(16px, 1.6vw, 20px);
+      letter-spacing: 0.2px;
+      color: var(--text);
+    }
+
+    .brand-dots {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .brand-dots i {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: block;
+    }
+    .brand-dots i:nth-child(1) { background: var(--g-blue); }
+    .brand-dots i:nth-child(2) { background: var(--g-red); }
+    .brand-dots i:nth-child(3) { background: var(--g-yellow); }
+    .brand-dots i:nth-child(4) { background: var(--g-green); }
+
+    .progress-label {
+      font-size: clamp(15px, 1.4vw, 18px);
+      font-weight: 700;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--g-blue), var(--g-green));
+      border-radius: 999px;
+      transition: width 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .stage-wrap {
+      flex: 1;
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 18px 28px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stage-card {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      padding: clamp(26px, 4vw, 48px);
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .stem-text {
+      font-size: clamp(19px, 2.1vw, 25px);
+      line-height: 1.65;
+      font-weight: 500;
+      color: var(--text-soft);
+    }
+    .stem-text strong {
+      color: #ffffff;
+      background: var(--stem-highlight-bg);
+      padding: 1px 8px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .stem-text code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
+
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 760px) {
+      .options-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .opt-card {
+      text-align: left;
+      font-family: var(--font-sans);
+      background: var(--surface-elevated);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      color: var(--text);
+      transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease, opacity 0.18s ease;
+    }
+    .opt-card:hover:not(.locked) {
+      border-color: var(--g-blue);
+      background: var(--surface-hover);
+      transform: translateY(-2px);
+    }
+    .opt-card.locked {
+      cursor: default;
+    }
+
+    .opt-letter {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-weight: 800;
+      font-size: 17px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .opt-text {
+      font-size: clamp(16px, 1.55vw, 20px);
+      line-height: 1.5;
+      font-weight: 500;
+    }
+
+    .opt-card.dimmed {
+      opacity: 0.35;
+    }
+
+    .opt-card.correct {
+      background: var(--correct-bg);
+      border-color: var(--correct-border);
+      box-shadow: 0 0 0 1px var(--correct-border), 0 12px 28px rgba(52, 168, 83, 0.24);
+      opacity: 1;
+    }
+    .opt-card.correct .opt-letter {
+      background: var(--correct-border);
+      border-color: var(--correct-border);
+      color: #ffffff;
+    }
+    .opt-card.correct .opt-text {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 8px;
+    }
+
+    .btn {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 11px 22px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-elevated);
+      color: var(--text);
+      cursor: pointer;
+      transition: background-color 0.18s ease, transform 0.18s ease, opacity 0.18s ease;
+    }
+    .btn:hover:not(:disabled) {
+      background: var(--surface-hover);
+      transform: translateY(-1px);
+    }
+    .btn:disabled {
+      opacity: 0.3;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: var(--g-blue);
+      border-color: var(--g-blue);
+      color: #ffffff;
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: #3367d6;
+      border-color: #3367d6;
+    }
+    .btn-next-ready {
+      background: var(--g-green);
+      border-color: var(--g-green);
+      color: #ffffff;
+    }
+    .btn-next-ready:hover:not(:disabled) {
+      background: #2d9249;
+      border-color: #2d9249;
+    }
+  </style>
+</head>
+<body>
+  <div class="google-bar"><span></span><span></span><span></span><span></span></div>
+
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <span class="brand-dots"><i></i><i></i><i></i><i></i></span>
+        <span>CGN Content Creator Panel · 嘉宾典故问答</span>
+      </div>
+      <div class="progress-label" id="qProgress">1 / 7</div>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </header>
+
+  <main class="stage-wrap">
+    <section class="stage-card">
+      <p class="stem-text" id="qStem"></p>
+      <div class="options-grid" id="optionsGrid"></div>
+      <div class="controls-row">
+        <button type="button" class="btn" id="btnPrev">← 上一题</button>
+        <button type="button" class="btn btn-primary" id="btnAction">揭晓答案</button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const QUESTIONS = [
+      {
+        stemHtml:
+          "“水手计划”是本场嘉宾<strong>许楠</strong>（北京单向街公益基金会创始人兼理事长）在 <strong>2018 年</strong>发起的一项青年创作资助项目，支持年轻作家、学者与艺术家走出熟知的生活圈，以田野调查的方式前往陌生地域开展创作（至今已举办五届）。请问“水手计划”这个名字背后的典故出自哪里？",
+        options: [
+          "法国诗人波德莱尔《恶之花·旅行》中的诗句：“真正的旅人只为出发而出发，心如气球般轻盈”",
+          "美国诗人惠特曼《草叶集》中的诗句：“做一个世界的水手，奔赴所有的港口”",
+          "葡萄牙诗人佩索阿著名的航海格言：“航行是必要的，生活倒不是必要的”",
+          "英国诗人丁尼生《尤利西斯》中的诗句：“扬帆驶向日落彼岸，求索、寻觅，绝不屈服”"
+        ],
+        correctIndex: 1
+      },
+      {
+        stemHtml:
+          "“世相（The Fair）”是本场嘉宾<strong>张伟</strong>在 <strong>2013 年</strong>创办的个人微信公众号（英文 ID 为 <code>thefair</code>，后于 <strong>2015 年</strong>升级创立内容公司与文化品牌“新世相”）。请问“世相（The Fair）”这个名字背后的典故出自哪里？",
+        options: [
+          "英国传统民谣《斯卡布罗集市》（Scarborough Fair），寓意红尘俗世如同一场人来人往、悲欢交织的集市",
+          "现代报业格言“无偏无惧，平允观世”（Fair and Fearless），寓意媒体人客观公允地记录时代面孔",
+          "莎士比亚戏剧《麦克白》开篇名句“美即是丑，丑即是美”（Fair is foul, and foul is fair），寓意人世表象的复杂幽微",
+          "经典文学意象与美国同名杂志《名利场》（Vanity Fair），截取其中的“The Fair”化为中文“世相”"
+        ],
+        correctIndex: 3
+      },
+      {
+        stemHtml:
+          "“语言即世界”是本场嘉宾<strong>张小珺</strong>在 <strong>2023 年</strong>离开机构媒体、独立创业后创立的工作室名称（出品深度科技与创投播客《张小珺Jùn｜商业访谈录》）。请问“语言即世界”这个名字背后的典故出自哪里？",
+        options: [
+          "德国哲学家海德格尔《关于人道主义的书信》中的名言：“语言是存在之家，人就栖居在语言的寓所中”",
+          "语言学“萨丕尔—沃尔夫假说”的核心命题：“人类并非生活在客观现实里，而是生活在语言所建构的世界里”",
+          "奥地利哲学家维特根斯坦《逻辑哲学论》中的名言：“我的语言的界限，就是我的世界的界限”",
+          "法国哲学家德里达《论文字学》中的著名命题：“文本之外别无他物，世界即由语言符号编织的巨网”"
+        ],
+        correctIndex: 2
+      },
+      {
+        stemHtml:
+          "“雅努斯翻译资助计划（The Janus Project）”是本场嘉宾<strong>许楠</strong>（北京单向街公益基金会）在 <strong>2021 年</strong>联合社科文献·甲骨文工作室发起的公益项目，专门资助在学术与文学领域从事严肃翻译的中文译者。请问名字中的“雅努斯（Janus）”源自什么典故？",
+        options: [
+          "罗马神话中掌管开端、门户、选择、过渡与时间的神祇，常被称为“双面神”",
+          "希腊神话中掌管语言解释、跨界行旅与神人传讯的信使之神，也是“阐释学”一词的词源",
+          "古埃及与托勒密王朝时期守护亚历山大图书馆译经院、掌管文字与书写的智慧神祇",
+          "早期古典传统中将希伯来与希腊典籍译为拉丁通行本、被后世尊为“译者守护神”的学者"
+        ],
+        correctIndex: 0
+      },
+      {
+        stemHtml:
+          "“elsewhere 别处发生”是本场嘉宾<strong>刘旌</strong>（前 36 氪《暗涌 WAVES》主编）在 <strong>2025 年底</strong>离开机构媒体后独立创办的科技与创投媒体及视频播客项目。它官网「关于」页最顶部印着名字背后的英文母句，请问“elsewhere（别处发生）”化用了哪句典故？",
+        options: [
+          "法国诗人兰波与作家米兰·昆德拉的名句 “Life is elsewhere”（生活在别处）",
+          "硅谷“乔伊定律（Joy's Law）”的经典科技命题 “Innovation happens elsewhere”（创新总在巨头围墙之外的别处发生）",
+          "贝克特现代戏剧《等待戈多》中的经典母题——真正决定命运的大事从不在场，总在“别处发生”",
+          "诺贝尔文学奖得主彼得·汉德克纪实文学中的观察信条——唯有离开喧嚣中心，才能在“别处”看清时代的真相"
+        ],
+        correctIndex: 1
+      },
+      {
+        stemHtml:
+          "“单向街”源于 <strong>2005—2006 年</strong>间在北京圆明园起步的独立书店“单向街图书馆”（后发展为“单向空间”），本场嘉宾<strong>许楠</strong>作为单向空间联合创办人，又在 <strong>2016 年</strong>发起创办了“北京单向街公益基金会”。请问“单向街”这个名字背后的典故出自哪里？",
+        options: [
+          "圆明园东门外第一家书店门前那条只能单向通行的林荫小巷，创始团队最初直接借用了门前路牌命名",
+          "英国作家乔治·奥威尔在《巴黎伦敦落魄记》中描写的知识分子聚居阅读的左岸单行老街",
+          "法国诺贝尔文学奖得主莫迪亚诺追寻城市记忆的代表作《暗店街》，早年读书会内部曾译为“单向街”",
+          "德国思想家瓦尔特·本雅明出版于 1928 年的著作《单向街》（Einbahnstraße）"
+        ],
+        correctIndex: 3
+      },
+      {
+        stemHtml:
+          "《黄昏时起飞》是由本场嘉宾<strong>许楠</strong>担任理事长的北京单向街公益基金会在 <strong>2026 年（今年 10 月）</strong>全新推出的思想对谈播客，邀请哲学、社会学与一线科技从业者共同探讨 AI 浪潮下的焦虑与人的处境。请问“黄昏时起飞”这个名字背后的典故是什么？",
+        options: [
+          "尼采《朝霞》结语中的飞鸟隐喻：“飞鸟在白昼尽头的黄昏飞越海洋，奔向尚未降临的黎明”",
+          "法国作家圣埃克苏佩里的小说《夜间飞行》：“在白昼秩序退去的黄昏起飞，于黑夜中独自寻找航标”",
+          "黑格尔《法哲学原理》中的名言：“密涅瓦的猫头鹰在黄昏时起飞”",
+          "加缪《西西弗神话》中的哲思：“在荒诞降临的黄昏，清醒的意识是人类唯一能起飞的羽翼”"
+        ],
+        correctIndex: 2
+      }
+    ];
+
+    const LETTERS = ["A", "B", "C", "D"];
+    let currentIndex = 0;
+    let revealed = false;
+
+    const qProgressEl = document.getElementById("qProgress");
+    const progressFillEl = document.getElementById("progressFill");
+    const qStemEl = document.getElementById("qStem");
+    const optionsGridEl = document.getElementById("optionsGrid");
+    const btnPrevEl = document.getElementById("btnPrev");
+    const btnActionEl = document.getElementById("btnAction");
+
+    function render() {
+      const q = QUESTIONS[currentIndex];
+      const total = QUESTIONS.length;
+
+      qProgressEl.textContent = `${currentIndex + 1} / ${total}`;
+      progressFillEl.style.width = `${((currentIndex + 1) / total) * 100}%`;
+      qStemEl.innerHTML = q.stemHtml;
+
+      optionsGridEl.innerHTML = "";
+      q.options.forEach((optText, idx) => {
+        const card = document.createElement("button");
+        card.type = "button";
+        card.className = "opt-card";
+
+        if (revealed) {
+          card.classList.add("locked");
+          if (idx === q.correctIndex) {
+            card.classList.add("correct");
+          } else {
+            card.classList.add("dimmed");
+          }
+        }
+
+        const letter = document.createElement("span");
+        letter.className = "opt-letter";
+        letter.textContent = revealed && idx === q.correctIndex ? "✓" : LETTERS[idx];
+
+        const text = document.createElement("div");
+        text.className = "opt-text";
+        text.textContent = optText;
+
+        card.appendChild(letter);
+        card.appendChild(text);
+
+        card.addEventListener("click", () => {
+          if (!revealed) {
+            revealed = true;
+            render();
+          }
+        });
+
+        optionsGridEl.appendChild(card);
+      });
+
+      btnPrevEl.disabled = currentIndex === 0;
+
+      if (!revealed) {
+        btnActionEl.textContent = "揭晓答案";
+        btnActionEl.className = "btn btn-primary";
+      } else if (currentIndex < total - 1) {
+        btnActionEl.textContent = "下一题 →";
+        btnActionEl.className = "btn btn-next-ready";
+      } else {
+        btnActionEl.textContent = "回到第 1 题";
+        btnActionEl.className = "btn btn-next-ready";
+      }
+    }
+
+    btnPrevEl.addEventListener("click", () => {
+      if (currentIndex > 0) {
+        currentIndex -= 1;
+        revealed = false;
+        render();
+      }
+    });
+
+    btnActionEl.addEventListener("click", () => {
+      if (!revealed) {
+        revealed = true;
+        render();
+      } else if (currentIndex < QUESTIONS.length - 1) {
+        currentIndex += 1;
+        revealed = false;
+        render();
+      } else {
+        currentIndex = 0;
+        revealed = false;
+        render();
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>
